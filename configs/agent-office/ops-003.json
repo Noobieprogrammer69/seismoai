@@ -1,0 +1,20 @@
+{
+  "id": "OPS-003",
+  "title": "Keep automatic scheduler operation free of model fitting and promotion",
+  "description": "Actual scheduler source registers weekly train; jobs.run_action('train') builds features, trains, may activate a candidate through training.py and issues a forecast. This bypasses the project's reviewed experiment/promotion workflow and can schedule a heavy job unattended. Remove automatic training from the ordinary scheduler while preserving sync/forecast/competition/evaluation and existing manual controlled research entry points. Report explicit automatic-training policy in saved scheduler state. Do not modify frozen inference, training implementation, issued records, OS/config or add an unreviewed opt-in bypass. A governed candidate-only experiment queue is separate future scope.",
+  "agent": "forge",
+  "priority": 1,
+  "status": "Ready",
+  "dependencies": [],
+  "scope": ["seismoai/scheduler.py", "tests/test_scheduler.py"],
+  "scientific_review_required": true,
+  "acceptance": [
+    "Ordinary scheduler never invokes training even after simulated weeks",
+    "Existing nontraining periodic actions and graceful durable state reporting retain behavior",
+    "No actual model fit, download, forecast issue or public promotion occurs in tests",
+    "Independent Sentinel and Seismo review; controlled manual research remains explicit"
+  ],
+  "documentation": ["AGENTS.md", "PROGRESS.md", "docs/agent-office/WORKFLOW.md"],
+  "tests": ["Isolated fake-clock scheduler regressions", "make lint", "Supported Docker full suite"],
+  "limitations": ["Manual training activation governance is separate existing behavior and must not be used without review/approval", "No autonomous experiment queue is newly claimed"]
+}

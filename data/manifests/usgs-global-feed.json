@@ -1,0 +1,11 @@
+{
+  "dataset": "Unfiltered USGS all-month worldwide feed",
+  "provider": "USGS",
+  "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_month.geojson",
+  "downloaded_at": "2026-11-28T12:25:53.202890Z",
+  "raw_file": "data/raw/usgs-global-feed-a77438e993676eedb10a793b3fd3171eb5b4c602d6f065b8d1e3b5655e43d5b1.json",
+  "checksum_sha256": "a77438e993676eedb10a793b3fd3171eb5b4c602d6f065b8d1e3b5655e43d5b1",
+  "record_count": 9469,
+  "license": "USGS public-domain policy; contributing networks may have terms",
+  "limitations": "Most recent month at acquisition. Display ingestion selects M2.5+; not a complete historical catalog."
+}

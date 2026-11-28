@@ -1,0 +1,251 @@
+[
+  {
+    "id": "OFFICE-001",
+    "title": "Official local observer, roles and persistent task workflow",
+    "description": "Official local observer, roles and persistent task workflow",
+    "agent": "atlas",
+    "priority": 1,
+    "status": "Ready",
+    "dependencies": [],
+    "scope": [
+      "scripts/team.py",
+      "scripts/office.py",
+      "configs/agent-office",
+      "docs/agent-office",
+      "tools/agent-office",
+      "infrastructure/agent-office.compose.yml"
+    ],
+    "acceptance": [
+      "Official pinned release; genuine session detected; no demo/cloud/credentials",
+      "Atomic claims and independent review tests pass",
+      "Document protected config and launch limitations honestly"
+    ],
+    "documentation": [
+      "AGENTS.md",
+      "PROGRESS.md",
+      "docs/agent-office/WORKFLOW.md"
+    ],
+    "tests": [
+      "pytest tests/test_team.py",
+      "Office rendered verification"
+    ],
+    "limitations": []
+  },
+  {
+    "id": "DATA-001",
+    "title": "Verify resumed street-service stages before reuse",
+    "description": "Audit scripts/verify_street_services.py: existing cached JSON is reused solely by filename. Add versioned query/provider/code identity and integrity validation before reuse. Preserve old stages, require explicit refresh for incompatible legacy evidence, and avoid unnecessary network downloads. No model or catalog changes.",
+    "agent": "nexus",
+    "priority": 1,
+    "status": "Ready",
+    "dependencies": [],
+    "scope": [
+      "scripts/verify_street_services.py",
+      "tests/test_street_verification.py"
+    ],
+    "acceptance": [
+      "Completed matching valid stages reused with no requests",
+      "Corrupt, mismatched and legacy stages cannot be silently reused",
+      "Atomic checkpoints, bounded requests and historical evidence preserved"
+    ],
+    "documentation": [
+      "AGENTS.md",
+      "PROGRESS.md",
+      "docs/agent-office/WORKFLOW.md"
+    ],
+    "tests": [
+      "Isolated tests for valid/mismatched/corrupt stage identities; no public requests"
+    ],
+    "limitations": []
+  },
+  {
+    "id": "QA-001",
+    "title": "Independently review task ledger and street recovery change",
+    "description": "Independently review task ledger and street recovery change",
+    "agent": "sentinel",
+    "priority": 2,
+    "status": "Ready",
+    "dependencies": [],
+    "scope": [
+      "tests/test_team.py",
+      "docs/agent-office/reviews"
+    ],
+    "acceptance": [
+      "Reproduce claim concurrency, ownership/dependencies, pause and review gates",
+      "Independently execute isolated street stage checks and inspect implementation",
+      "Record actual failures and limitations"
+    ],
+    "documentation": [
+      "AGENTS.md",
+      "PROGRESS.md",
+      "docs/agent-office/WORKFLOW.md"
+    ],
+    "tests": [
+      "make lint",
+      "pytest tests/test_team.py tests/test_street_verification.py"
+    ],
+    "limitations": []
+  },
+  {
+    "id": "GEO-001",
+    "title": "Verify two-capture Street comparison in actual browser",
+    "description": "Verify two-capture Street comparison in actual browser",
+    "agent": "terra",
+    "priority": 2,
+    "status": "Backlog",
+    "dependencies": [],
+    "scope": [
+      "apps/web/components/street-explorer.tsx",
+      "apps/web/tests/street.spec.ts"
+    ],
+    "acceptance": [
+      "Actual source images/dates/coordinate offsets tested without fabricating media",
+      "One active map retained and missing imagery handled"
+    ],
+    "documentation": [
+      "AGENTS.md",
+      "PROGRESS.md",
+      "docs/agent-office/WORKFLOW.md"
+    ],
+    "tests": [
+      "Sequential production build and software Playwright"
+    ],
+    "limitations": []
+  },
+  {
+    "id": "UI-001",
+    "title": "Review Street panel readability and comparison controls",
+    "description": "Review Street panel readability and comparison controls",
+    "agent": "pixel",
+    "priority": 2,
+    "status": "Backlog",
+    "dependencies": [],
+    "scope": [],
+    "acceptance": [
+      "Rendered findings with real screenshots; fix only confirmed defects"
+    ],
+    "documentation": [
+      "AGENTS.md",
+      "PROGRESS.md",
+      "docs/agent-office/WORKFLOW.md"
+    ],
+    "tests": [
+      "Both themes, phone/tablet/desktop"
+    ],
+    "limitations": []
+  },
+  {
+    "id": "API-001",
+    "title": "Audit geographic API query bounds and error recovery",
+    "description": "Audit geographic API query bounds and error recovery",
+    "agent": "core",
+    "priority": 2,
+    "status": "Backlog",
+    "dependencies": [],
+    "scope": [],
+    "acceptance": [
+      "Actual API findings with reproduction; no duplicate services"
+    ],
+    "documentation": [
+      "AGENTS.md",
+      "PROGRESS.md",
+      "docs/agent-office/WORKFLOW.md"
+    ],
+    "tests": [
+      "Targeted API regression tests"
+    ],
+    "limitations": []
+  },
+  {
+    "id": "ML-001",
+    "title": "Read-only corrected Random Forest artifact/reference audit",
+    "description": "Read-only corrected Random Forest artifact/reference audit",
+    "agent": "neural",
+    "priority": 2,
+    "status": "Backlog",
+    "dependencies": [],
+    "scope": [],
+    "acceptance": [
+      "Verify saved config/inference; no new fitting or test-set tuning"
+    ],
+    "documentation": [
+      "AGENTS.md",
+      "PROGRESS.md",
+      "docs/agent-office/WORKFLOW.md"
+    ],
+    "tests": [
+      "scripts/audit_nextgen.py"
+    ],
+    "limitations": []
+  },
+  {
+    "id": "SCI-001",
+    "title": "Review independent aftershock evidence requirements",
+    "description": "Review independent aftershock evidence requirements",
+    "agent": "seismo",
+    "priority": 2,
+    "status": "Backlog",
+    "dependencies": [],
+    "scope": [],
+    "acceptance": [
+      "Document next independent protocol without changing frozen inference"
+    ],
+    "documentation": [
+      "AGENTS.md",
+      "PROGRESS.md",
+      "docs/agent-office/WORKFLOW.md"
+    ],
+    "tests": [
+      "Inspect frozen benchmark and competition identities"
+    ],
+    "limitations": []
+  },
+  {
+    "id": "OPS-001",
+    "title": "Verify resource budgets and recovery procedure",
+    "description": "Verify resource budgets and recovery procedure",
+    "agent": "forge",
+    "priority": 2,
+    "status": "Backlog",
+    "dependencies": [],
+    "scope": [],
+    "acceptance": [
+      "One active task default; owned-process stop and exact resume verified"
+    ],
+    "documentation": [
+      "AGENTS.md",
+      "PROGRESS.md",
+      "docs/agent-office/WORKFLOW.md"
+    ],
+    "tests": [
+      "Resource and recovery checks"
+    ],
+    "limitations": []
+  },
+  {
+    "id": "OFFICE-002",
+    "title": "Correct upstream pending-code-mode test verdict compatibility",
+    "description": "Observed official0.3.0 feed marked a pending wrapped make test as passed although actual native exit was124. Investigate structured session_id/wait handling using isolated fixtures; keep live activity genuine and preserve original package until a reviewed separate pinned fork is justified.",
+    "agent": "forge",
+    "priority": 1,
+    "status": "Backlog",
+    "dependencies": [],
+    "scope": [
+      "tools/agent-office-observer-fork"
+    ],
+    "acceptance": [
+      "Pending commands never emit premature test_pass",
+      "Structured session and wait outcomes preserve nonzero/timeout failures",
+      "No live fake events or automatic task completion"
+    ],
+    "documentation": [
+      "docs/agent-office/UPSTREAM_ISSUES.md"
+    ],
+    "tests": [
+      "Isolated upstream-format parser fixtures and actual bounded process validation"
+    ],
+    "limitations": [
+      "Published package unchanged; native control remains unverified"
+    ]
+  }
+]

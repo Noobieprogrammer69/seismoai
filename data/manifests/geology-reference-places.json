@@ -1,0 +1,12 @@
+{
+  "dataset": "Natural Earth reference settlements reused for geological context",
+  "provider": "Natural Earth",
+  "source_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_populated_places_simple.geojson",
+  "license": "Public domain https://www.naturalearthdata.com/about/terms-of-use/",
+  "downloaded_at": "2026-11-26T07:25:04.789623+00:00",
+  "records": 7342,
+  "processed_path": "data/processed/geology/reference-places.json",
+  "processed_sha256": "10850ec08cb5063cfe14e3ceeb3d21dee8929a06e89a68a2b0c157cbc7f887ce",
+  "processing_version": "copied existing acquired coordinates",
+  "limitations": "Reference settlement points, not a complete municipality inventory or official boundaries"
+}

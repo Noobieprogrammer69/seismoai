@@ -1,0 +1,30 @@
+{
+  "dataset": "USGS ComCat regional catalog",
+  "provider": "USGS",
+  "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2020-01-01&endtime=2024-01-01&minlatitude=3&maxlatitude=23&minlongitude=115&maxlongitude=129&minmagnitude=4&orderby=time-asc&limit=20000",
+  "license": "USGS-authored data are public domain in the US; contributing networks may have additional terms. See DATA_SOURCES.md.",
+  "downloaded_at": "2026-11-26T05:56:00.238426Z",
+  "query": {},
+  "checksum_sha256": "dcaa90a952d156af9fc28613f2c52e36b7384790c3dd51cc12b200e5514958cc",
+  "raw_file": "data/raw/usgs-dcaa90a952d156af9fc28613f2c52e36b7384790c3dd51cc12b200e5514958cc.geojson",
+  "record_count": 3930,
+  "format": "GeoJSON",
+  "processing_version": "0.1.0",
+  "limitations": [
+    "Retrospective preferred solutions; original publication times unavailable",
+    "M4 download floor truncates completeness estimation below M4",
+    "Mixed magnitude scales are not homogenized"
+  ],
+  "statistics": {
+    "received": 3930,
+    "inserted": 3930,
+    "revised": 0,
+    "unchanged": 0,
+    "rejected": 0,
+    "excluded_type": 0
+  },
+  "covered_time": [
+    "2020-01-02T09:30:44.810000",
+    "2023-12-31T17:00:47.300000"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "dataset": "PB2002 plate polygons",
+  "provider": "Bird (2003); Ahlenius / Nordpil (2014)",
+  "source_url": "https://raw.githubusercontent.com/fraxen/tectonicplates/339b0c56563c118307b1f4542703047f5f698fae/GeoJSON/PB2002_plates.json",
+  "license": "ODC-By 1.0",
+  "license_url": "https://opendatacommons.org/licenses/by/1-0/",
+  "version": "339b0c56563c118307b1f4542703047f5f698fae",
+  "downloaded_at": "2026-11-27T01:26:23.024099Z",
+  "sha256": "922918f970baf7e645821a4a728b945dbb5eeac1337d71d087fba021bcc79e21",
+  "processed_path": "data/processed/geology/plate-polygons.geojson",
+  "processed_sha256": "ccdb0daaf56297275e12c9a6607ec02e39144f441d061a1a908cdd26116509a7",
+  "records": 54,
+  "publication": "PB2002 / Bird 2003",
+  "limitations": "Generalized plate model; not local hazard, fault plane or slab-depth geometry."
+}

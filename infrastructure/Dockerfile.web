@@ -1,0 +1,13 @@
+FROM node:26-bookworm-slim
+WORKDIR /app
+ARG API_INTERNAL_URL=http://api:8000
+ARG NEXT_PUBLIC_MAPILLARY_ACCESS_TOKEN=
+ENV NEXT_PUBLIC_MAPILLARY_ACCESS_TOKEN=$NEXT_PUBLIC_MAPILLARY_ACCESS_TOKEN
+ENV NEXT_TELEMETRY_DISABLED=1 API_INTERNAL_URL=$API_INTERNAL_URL
+COPY apps/web/package.json apps/web/package-lock.json ./
+RUN npm ci --ignore-scripts --no-audit --no-fund
+COPY apps/web ./
+RUN npm run build && chown -R node:node /app/.next
+USER node
+EXPOSE 3000
+CMD ["npm", "run", "start", "--", "--hostname", "0.0.0.0"]

@@ -1,0 +1,37 @@
+{
+  "dataset": "USGS ComCat catalog",
+  "provider": "USGS",
+  "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2011-07-02T12%3A00%3A00&endtime=2011-10-01T18%3A00%3A00&minmagnitude=4.5&eventtype=earthquake&format=geojson&orderby=time-asc&limit=20000",
+  "license": "USGS-authored data are public domain in the US; contributing networks may have additional terms. See DATA_SOURCES.md.",
+  "downloaded_at": "2026-11-27T01:54:18.842315Z",
+  "processed_at": "2026-11-27T01:54:18.842328Z",
+  "query": {
+    "starttime": "2011-07-02T12:00:00",
+    "endtime": "2011-10-01T18:00:00",
+    "minmagnitude": 4.5,
+    "eventtype": "earthquake",
+    "scope": "global"
+  },
+  "checksum_sha256": "54260c3c821ad05e0016dff1ac99ac53adf0de4425d6a98e5c580efe463193fa",
+  "raw_file": "data/raw/usgs-54260c3c821ad05e0016dff1ac99ac53adf0de4425d6a98e5c580efe463193fa.geojson",
+  "record_count": 1996,
+  "format": "GeoJSON",
+  "processing_version": "0.1.0",
+  "limitations": [
+    "Retrospective preferred solutions; original publication times unavailable",
+    "M4 download floor truncates completeness estimation below M4",
+    "Mixed magnitude scales are not homogenized"
+  ],
+  "statistics": {
+    "received": 1996,
+    "inserted": 1887,
+    "revised": 0,
+    "unchanged": 109,
+    "rejected": 0,
+    "excluded_type": 0
+  },
+  "covered_time": [
+    "2011-07-02T17:02:53.710000",
+    "2011-10-01T17:54:15.250000"
+  ]
+}

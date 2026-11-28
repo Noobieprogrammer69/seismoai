@@ -1,0 +1,6 @@
+{
+  "name": "seismoai-private-agent-office",
+  "private": true,
+  "description": "Local developer control center; separate from SeismoAI production",
+  "dependencies": { "theagentoffice": "0.3.0" }
+}

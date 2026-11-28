@@ -1,0 +1,22 @@
+# SeismoAI local development team
+
+This is a private developer control center, separate from the production application. The official [bas3line/agent-office](https://github.com/bas3line/agent-office) npm release **theagentoffice@0.3.0** is pinned in `tools/agent-office/package-lock.json`. Upstream source/tag identity, package integrity and installed CLI hashes are in `configs/agent-office/upstream.json`; MIT attribution is in [LICENSE.md](LICENSE.md).
+
+The nine roles are reusable responsibilities, not nine continuously running agents. Default: one specialist worker, with Atlas coordinating; inactive roles have no fabricated activity. Native Codex subagents were actually delegated in this session and detected by the unchanged office transcript parser. Codex assigns its own nickname (for example Confucius); a real `office_status` identifies the SeismoAI role. No replacement office animation or fabricated transcript is used.
+
+## Current runtime — 28 November product sprint
+
+All nine project roles are installed and exposed by this session. Atlas actually delegated Core, Pixel, Forge, Neural, Terra, Nexus, Seismo and Sentinel natively, sequentially; their exact paths/commands are recorded in [SPRINT_20261128.md](SPRINT_20261128.md) and PROGRESS.md. Direct Agent Office MCP status/peer calls now succeed against the externally running local office. This does not establish ownership of that process, native Hire controls or approval/terminal acceptance. No installer/authentication changes were required for the sprint. Read the historical evidence below with these updates in mind.
+
+## Historical integration evidence and remaining control scope
+
+- Installed Codex CLI0.160.0 reports an existing ChatGPT login and stable `multi_agent`. No API key, authentication copy, provider change or billing account was introduced.
+- The original official readonly observer was verified on **http://127.0.0.1:4747**, with `--local-only --agents codex --no-control`, no credentials mounted, 384MiB/0.5CPU limits. Real parent/subagent activity, source edits and status messages appeared in actual browser screenshots. The current externally running office is separately observed through MCP; do not start a second observer on the same port.
+- Official MCP initialization and schemas for all five tools were inspected; status calls wrote genuine activity. At the original milestone `office_peers` only worked in the observer network. Current direct status/peer calls succeed. Schemas alone do not verify every tool's visual behavior. No fake failure, flip or celebration is sent.
+- Native office listening returns EPERM in this coding session. A separate Codex CLI probe fails to initialize its app-server against the protected readonly home. Native session hiring, terminal control and approval buttons are **not verified here**. They remain upstream capabilities, not a completed local acceptance claim.
+- Update, 28 November product sprint: all nine project-scoped `.codex/agents/*.toml` files are now present, parse successfully and exactly match `configs/agent-office/agents/`. This session exposes the nine named native role types. Atlas launched `/root/core_location` with the actual `core` type after OFFICE-002 handed off; other roles remain queued until used. The earlier protected-installation blocker has been superseded by observed file/runtime availability, without modifying protected configuration in this session. Native Office Hire/terminal/approval acceptance remains separate and unverified. Official custom-agent documentation is [here](https://learn.chatgpt.com/docs/agent-configuration/subagents).
+- The official scoped installer dry-run proposes only Codex config and the office skill. Existing config was backed up privately; no protected config, approval setting, user authentication, OS setting or startup service was changed.
+
+See [WORKFLOW.md](WORKFLOW.md) for commands and [RECOVERY.md](RECOVERY.md) before restarting interrupted work. The integration is partially verified until native Codex integration can be exercised from a writable local terminal.
+
+Observed upstream compatibility issues: pending wrapped commands can receive premature green test labels, named-file counts are incomplete for this runtime, and manual role statuses can remain on a parent display. See [UPSTREAM_ISSUES.md](UPSTREAM_ISSUES.md); actual exit codes, source reports and the ledger remain authoritative. Inspector capture waits for the real opening animation before visual verification.

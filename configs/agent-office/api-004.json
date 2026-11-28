@@ -1,0 +1,15 @@
+{
+  "id": "API-004",
+  "title": "Expose the actual observational overview magnitude filter",
+  "description": "Independent rendered QA found global overview labels M4.0 while actual backend statistics use M4.5. Expose minimum_magnitude directly from the existing applied query variable, leaving calculations, bounds, windows, acquisition and forecasting unchanged. Verify regional/global applied filter with isolated SQL fixtures; this is an observation filter, not completeness certification.",
+  "agent": "core",
+  "priority": 1,
+  "status": "Ready",
+  "dependencies": [],
+  "scope": ["seismoai/intelligence.py", "tests/test_overview_metadata.py"],
+  "scientific_review_required": true,
+  "acceptance": ["Response metadata matches existing applied filter", "Real isolated SQL tests reproduce missing contract and verify regional/global counts", "No statistical or forecast implementation changes", "Independent Sentinel and Seismo approvals"],
+  "documentation": ["PROGRESS.md", "docs/agent-office/SPRINT_20261128.md"],
+  "tests": ["Targeted isolated regression", "Supported full Python suite", "make lint"],
+  "limitations": ["Filtering metadata is not catalog completeness or hazard", "No source acquisition, fitting or promotion"]
+}

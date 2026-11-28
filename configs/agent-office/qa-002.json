@@ -1,0 +1,14 @@
+{
+  "id": "QA-002",
+  "title": "Independently verify Atlas product sprint",
+  "description": "Independently inspect API-002, API-004, UI-002, UI-003, UI-004, UI-005 and OPS-003 plus ML-002, GEO-002, DATA-002, OPS-002, SCI-002 and SCI-003 reports. Run sequential full supported Python, lint and cold real rendered browser checks with max-failures=1; successful acceptance must execute every final test. Preserve prior failed runs/held-real-JS reproduction and review final evidence/source identities. Do not implement owner code or certify untested behavior.",
+  "agent": "sentinel",
+  "priority": 1,
+  "status": "Ready",
+  "dependencies": [],
+  "scope": ["docs/agent-office/reviews/QA-002.md"],
+  "acceptance": ["Independent source review", "Full supported suite and required lint recorded", "Real-source browser checks with screenshots", "Failures handed back to original owner", "Evidence finalized before ledger approvals"],
+  "documentation": ["PROGRESS.md", "docs/agent-office/SPRINT_20261128.md"],
+  "tests": ["Source-mounted Docker pytest", "make lint", "Software-rendered Playwright"],
+  "limitations": ["Native make test timeout remains recorded separately", "No training, forecast issue, paid service or public notification"]
+}

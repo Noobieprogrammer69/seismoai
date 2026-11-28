@@ -1,0 +1,608 @@
+{
+  "name": "Street imagery service verification",
+  "checked_at": "2026-11-27T18:25:24.922111Z",
+  "format": "JSON metadata only",
+  "processing_version": "street-v1",
+  "cases": [
+    {
+      "location": "Manila",
+      "query": {
+        "latitude": 14.5995,
+        "longitude": 120.9842,
+        "radius_m": 250
+      },
+      "checked_at": "2026-11-27T18:19:19.760946Z",
+      "providers": [
+        {
+          "provider": "kartaview",
+          "status": "available",
+          "positions": 21,
+          "seconds": 0.4064893100003246,
+          "reason": null,
+          "sample": [
+            {
+              "id": "2530173529",
+              "provider": "kartaview",
+              "latitude": 14.599516,
+              "longitude": 120.984213,
+              "captured_at": "2024-12-15 06:37:09.000",
+              "capture_timezone": "Provider timezone unspecified",
+              "heading": 190.74,
+              "panorama": false,
+              "projection": "PLANE",
+              "sequence_id": "10404217",
+              "sequence_index": 801,
+              "creator": "Contributor 236937",
+              "location_name": "Naia Road Barangay 193, Pasay, Philippines",
+              "accuracy_m": null,
+              "image_url": "https://storage13.openstreetcam.org/files/photo/2024/12/15/lth/10404217_93e15_675f4f7a1d5b8.jpg",
+              "source_url": "https://kartaview.org/map",
+              "attribution": "\u00a9 Telenav and OpenStreetCam Contributors / KartaView \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 2.2574442209873142
+            },
+            {
+              "id": "2508390793",
+              "provider": "kartaview",
+              "latitude": 14.599485,
+              "longitude": 120.984222,
+              "captured_at": "2024-11-20 01:39:51.000",
+              "capture_timezone": "Provider timezone unspecified",
+              "heading": 191.4,
+              "panorama": false,
+              "projection": "PLANE",
+              "sequence_id": "10213545",
+              "sequence_index": 1912,
+              "creator": "Contributor 237001",
+              "location_name": "Vinegar Street Karuhatan, Valenzuela, Philippines",
+              "accuracy_m": null,
+              "image_url": "https://storage13.openstreetcam.org/files/photo/2024/11/20/lth/10213545_405e5_673d51d7d7bca.jpg",
+              "source_url": "https://kartaview.org/map",
+              "attribution": "\u00a9 Telenav and OpenStreetCam Contributors / KartaView \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 2.8937141619349678
+            },
+            {
+              "id": "2509609337",
+              "provider": "kartaview",
+              "latitude": 14.599471,
+              "longitude": 120.984195,
+              "captured_at": "2024-11-21 03:18:27.000",
+              "capture_timezone": "Provider timezone unspecified",
+              "heading": 184.0,
+              "panorama": false,
+              "projection": "PLANE",
+              "sequence_id": "10221705",
+              "sequence_index": 1403,
+              "creator": "Contributor 236969",
+              "location_name": "801 Quirino Highway Gulod, Quezon City, Philippines",
+              "accuracy_m": null,
+              "image_url": "https://storage13.openstreetcam.org/files/photo/2024/11/21/lth/10221705_45b17_673efb774bc18.jpg",
+              "source_url": "https://kartaview.org/map",
+              "attribution": "\u00a9 Telenav and OpenStreetCam Contributors / KartaView \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 3.2536137628160806
+            }
+          ]
+        },
+        {
+          "provider": "panoramax",
+          "status": "no_images",
+          "positions": 0,
+          "seconds": 0.6566042449994711,
+          "reason": "Bounded metadata sample; only supported public processed CC BY-SA 4.0 assets. No complete coverage inference.",
+          "sample": []
+        }
+      ]
+    },
+    {
+      "location": "Davao",
+      "query": {
+        "latitude": 7.0638,
+        "longitude": 125.6085,
+        "radius_m": 250
+      },
+      "checked_at": "2026-11-27T18:19:20.826601Z",
+      "providers": [
+        {
+          "provider": "kartaview",
+          "status": "no_images",
+          "positions": 0,
+          "seconds": 0.0003978039967478253,
+          "reason": null,
+          "sample": []
+        },
+        {
+          "provider": "panoramax",
+          "status": "no_images",
+          "positions": 0,
+          "seconds": 0.0002038610036834143,
+          "reason": "Bounded metadata sample; only supported public processed CC BY-SA 4.0 assets. No complete coverage inference.",
+          "sample": []
+        }
+      ]
+    },
+    {
+      "location": "Paris",
+      "query": {
+        "latitude": 48.85702,
+        "longitude": 2.35313,
+        "radius_m": 250
+      },
+      "checked_at": "2026-11-27T18:19:20.829063Z",
+      "providers": [
+        {
+          "provider": "kartaview",
+          "status": "available",
+          "positions": 8,
+          "seconds": 0.6023785509969457,
+          "reason": null,
+          "sample": [
+            {
+              "id": "20258680",
+              "provider": "kartaview",
+              "latitude": 48.857086,
+              "longitude": 2.35321,
+              "captured_at": "2017-02-28 10:33:49.000",
+              "capture_timezone": "Provider timezone unspecified",
+              "heading": 288.04,
+              "panorama": false,
+              "projection": "PLANE",
+              "sequence_id": "53134",
+              "sequence_index": 891,
+              "creator": "Contributor 53",
+              "location_name": "Rue Auguste Bartholdi, 15th Arrondissement, Paris, Ile-de-France, France, FR",
+              "accuracy_m": null,
+              "image_url": "https://storage1.openstreetcam.org/files/photo/2017/3/10/lth/53134_1d629_58c2bf1ae6ec3.jpg",
+              "source_url": "https://kartaview.org/map",
+              "attribution": "\u00a9 Telenav and OpenStreetCam Contributors / KartaView \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 9.398569425346977
+            },
+            {
+              "id": "1693577785",
+              "provider": "kartaview",
+              "latitude": 48.857161,
+              "longitude": 2.352745,
+              "captured_at": "2023-02-07 15:48:13.000",
+              "capture_timezone": "Provider timezone unspecified",
+              "heading": 98.77,
+              "panorama": false,
+              "projection": "PLANE",
+              "sequence_id": "6738953",
+              "sequence_index": 227,
+              "creator": "Contributor 19862",
+              "location_name": "Caf\u00e9 Benjamin, 53 rue de Rivoli, Paris, 75001, France",
+              "accuracy_m": null,
+              "image_url": "https://storage13.openstreetcam.org/files/photo/2023/2/8/lth/6738953_c9a1d5f1334c06a7ab99986204fd885c.jpg",
+              "source_url": "https://kartaview.org/map",
+              "attribution": "\u00a9 Telenav and OpenStreetCam Contributors / KartaView \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 32.31135753138284
+            },
+            {
+              "id": "1194748773",
+              "provider": "kartaview",
+              "latitude": 48.857519,
+              "longitude": 2.352594,
+              "captured_at": "2018-04-03 12:06:25.000",
+              "capture_timezone": "Provider timezone unspecified",
+              "heading": 243.47,
+              "panorama": false,
+              "projection": "PLANE",
+              "sequence_id": "3299977",
+              "sequence_index": 605,
+              "creator": "Contributor 98",
+              "location_name": "29 Quai De L'oise, 75019 Paris, France",
+              "accuracy_m": null,
+              "image_url": "https://storage13.openstreetcam.org/files/photo/2020/11/28/lth/3299977_cf221_5fc25e2465046.jpg",
+              "source_url": "https://kartaview.org/map",
+              "attribution": "\u00a9 Telenav and OpenStreetCam Contributors / KartaView \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 68.01765445609341
+            }
+          ]
+        },
+        {
+          "provider": "panoramax",
+          "status": "available",
+          "positions": 18,
+          "seconds": 0.007746540999505669,
+          "reason": "Bounded metadata sample; only supported public processed CC BY-SA 4.0 assets. No complete coverage inference.",
+          "sample": [
+            {
+              "id": "7e633654-2ea3-4de9-a06b-ceaf83265fa8",
+              "provider": "panoramax",
+              "latitude": 48.857023261,
+              "longitude": 2.353131313,
+              "captured_at": "2025-12-02T14:01:14.560000+00:00",
+              "capture_timezone": "Source ISO8601 offset",
+              "heading": 102,
+              "panorama": true,
+              "projection": "equirectangular",
+              "sequence_id": "b0bee38e-c4bd-4e41-891a-fd0544586090",
+              "sequence_index": 1369,
+              "creator": "Lejun",
+              "accuracy_m": 4.0,
+              "image_url": "https://panoramax.openstreetmap.fr/derivates/7e/63/36/54/2ea3-4de9-a06b-ceaf83265fa8/sd.jpg",
+              "source_url": "https://api.panoramax.xyz/api/collections/b0bee38e-c4bd-4e41-891a-fd0544586090/items/7e633654-2ea3-4de9-a06b-ceaf83265fa8",
+              "attribution": "Panoramax \u00b7 Lejun \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 0.3752269215712071
+            },
+            {
+              "id": "f43c0070-bf24-4ca7-84f1-92dedb01e43c",
+              "provider": "panoramax",
+              "latitude": 48.85703267,
+              "longitude": 2.353088686,
+              "captured_at": "2025-12-02T14:01:12.556000+00:00",
+              "capture_timezone": "Source ISO8601 offset",
+              "heading": 102,
+              "panorama": true,
+              "projection": "equirectangular",
+              "sequence_id": "b0bee38e-c4bd-4e41-891a-fd0544586090",
+              "sequence_index": 1368,
+              "creator": "Lejun",
+              "accuracy_m": 4.0,
+              "image_url": "https://panoramax.openstreetmap.fr/derivates/f4/3c/00/70/bf24-4ca7-84f1-92dedb01e43c/sd.jpg",
+              "source_url": "https://api.panoramax.xyz/api/collections/b0bee38e-c4bd-4e41-891a-fd0544586090/items/f43c0070-bf24-4ca7-84f1-92dedb01e43c",
+              "attribution": "Panoramax \u00b7 Lejun \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 3.3430880885843868
+            },
+            {
+              "id": "c4c416d9-4a11-44f5-82f2-330028c989c3",
+              "provider": "panoramax",
+              "latitude": 48.857013692,
+              "longitude": 2.353174689,
+              "captured_at": "2025-12-02T14:01:16.562000+00:00",
+              "capture_timezone": "Source ISO8601 offset",
+              "heading": 102,
+              "panorama": true,
+              "projection": "equirectangular",
+              "sequence_id": "b0bee38e-c4bd-4e41-891a-fd0544586090",
+              "sequence_index": 1370,
+              "creator": "Lejun",
+              "accuracy_m": 4.0,
+              "image_url": "https://panoramax.openstreetmap.fr/derivates/c4/c4/16/d9/4a11-44f5-82f2-330028c989c3/sd.jpg",
+              "source_url": "https://api.panoramax.xyz/api/collections/b0bee38e-c4bd-4e41-891a-fd0544586090/items/c4c416d9-4a11-44f5-82f2-330028c989c3",
+              "attribution": "Panoramax \u00b7 Lejun \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 3.353514637507364
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "Berlin",
+      "query": {
+        "latitude": 52.52,
+        "longitude": 13.405,
+        "radius_m": 250
+      },
+      "checked_at": "2026-11-27T18:19:21.442545Z",
+      "providers": [
+        {
+          "provider": "kartaview",
+          "status": "available",
+          "positions": 29,
+          "seconds": 0.5991526500001783,
+          "reason": null,
+          "sample": [
+            {
+              "id": "1050328926",
+              "provider": "kartaview",
+              "latitude": 52.520025,
+              "longitude": 13.405019,
+              "captured_at": "2020-02-21 15:15:41.000",
+              "capture_timezone": "Provider timezone unspecified",
+              "heading": 315.12,
+              "panorama": false,
+              "projection": "PLANE",
+              "sequence_id": "2911154",
+              "sequence_index": 303,
+              "creator": "Contributor 37850",
+              "location_name": "Holzmarktstra\u00dfe 34, 10243 Berlin, Germany",
+              "accuracy_m": null,
+              "image_url": "https://storage13.openstreetcam.org/files/photo/2020/8/14/lth/2911154_d05fe_5f363424747bf.jpg",
+              "source_url": "https://kartaview.org/map",
+              "attribution": "\u00a9 Telenav and OpenStreetCam Contributors / KartaView \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 3.0663470265899226
+            },
+            {
+              "id": "145255213",
+              "provider": "kartaview",
+              "latitude": 52.519996,
+              "longitude": 13.404948,
+              "captured_at": "2017-10-17 15:13:25.000",
+              "capture_timezone": "Provider timezone unspecified",
+              "heading": 52.86,
+              "panorama": false,
+              "projection": "PLANE",
+              "sequence_id": "941433",
+              "sequence_index": 234,
+              "creator": "Contributor 85",
+              "location_name": "Tiergartenstra\u00dfe, Tiergarten, Berlin, Germany, DE",
+              "accuracy_m": null,
+              "image_url": "https://storage6.openstreetcam.org/files/photo/2017/10/17/lth/941433_6c638_35.jpg",
+              "source_url": "https://kartaview.org/map",
+              "attribution": "\u00a9 Telenav and OpenStreetCam Contributors / KartaView \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 3.5576836866521746
+            },
+            {
+              "id": "145091289",
+              "provider": "kartaview",
+              "latitude": 52.520028,
+              "longitude": 13.404949,
+              "captured_at": "2017-10-16 17:53:54.000",
+              "capture_timezone": "Provider timezone unspecified",
+              "heading": 52.92,
+              "panorama": false,
+              "projection": "PLANE",
+              "sequence_id": "941217",
+              "sequence_index": 7370,
+              "creator": "Contributor 85",
+              "location_name": "Kantstra\u00dfe, Charlottenburg, Berlin, Germany, DE",
+              "accuracy_m": null,
+              "image_url": "https://storage6.openstreetcam.org/files/photo/2017/10/17/lth/941217_082fd_21.jpg",
+              "source_url": "https://kartaview.org/map",
+              "attribution": "\u00a9 Telenav and OpenStreetCam Contributors / KartaView \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 4.657506910163318
+            }
+          ]
+        },
+        {
+          "provider": "panoramax",
+          "status": "available",
+          "positions": 2,
+          "seconds": 0.6611745609989157,
+          "reason": "Bounded metadata sample; only supported public processed CC BY-SA 4.0 assets. No complete coverage inference.",
+          "sample": [
+            {
+              "id": "6015c1d7-ca37-49bb-879f-e5aa1cddee83",
+              "provider": "panoramax",
+              "latitude": 52.518333333,
+              "longitude": 13.407222222,
+              "captured_at": "2024-04-15T16:30:55.081300+00:00",
+              "capture_timezone": "Source ISO8601 offset",
+              "heading": null,
+              "panorama": false,
+              "projection": "perspective",
+              "sequence_id": "d87dffd0-76e9-44f4-aa76-6ca4057cc04c",
+              "sequence_index": 1,
+              "creator": "20Jakob09",
+              "accuracy_m": 5.0,
+              "image_url": "https://panoramax.openstreetmap.fr/derivates/60/15/c1/d7/ca37-49bb-879f-e5aa1cddee83/sd.jpg",
+              "source_url": "https://api.panoramax.xyz/api/collections/d87dffd0-76e9-44f4-aa76-6ca4057cc04c/items/6015c1d7-ca37-49bb-879f-e5aa1cddee83",
+              "attribution": "Panoramax \u00b7 20Jakob09 \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 239.06207110950533
+            },
+            {
+              "id": "19dfe081-3232-4ade-a737-8253af171ae3",
+              "provider": "panoramax",
+              "latitude": 52.518055556,
+              "longitude": 13.406666667,
+              "captured_at": "2024-04-15T16:32:33.097700+00:00",
+              "capture_timezone": "Source ISO8601 offset",
+              "heading": null,
+              "panorama": false,
+              "projection": "perspective",
+              "sequence_id": "2d787b4a-0c23-425d-9368-86684de6bf67",
+              "sequence_index": 1,
+              "creator": "20Jakob09",
+              "accuracy_m": 5.0,
+              "image_url": "https://panoramax.openstreetmap.fr/derivates/19/df/e0/81/3232-4ade-a737-8253af171ae3/sd.jpg",
+              "source_url": "https://api.panoramax.xyz/api/collections/2d787b4a-0c23-425d-9368-86684de6bf67/items/19dfe081-3232-4ade-a737-8253af171ae3",
+              "attribution": "Panoramax \u00b7 20Jakob09 \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 244.16481971838786
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": "Jakarta",
+      "query": {
+        "latitude": -6.1939,
+        "longitude": 106.8494,
+        "radius_m": 250
+      },
+      "checked_at": "2026-11-27T18:19:22.704557Z",
+      "providers": [
+        {
+          "provider": "kartaview",
+          "status": "available",
+          "positions": 28,
+          "seconds": 1.930852714998764,
+          "reason": null,
+          "sample": [
+            {
+              "id": "636732306",
+              "provider": "kartaview",
+              "latitude": -6.193914,
+              "longitude": 106.849428,
+              "captured_at": "2020-04-19 08:58:23.000",
+              "capture_timezone": "Provider timezone unspecified",
+              "heading": 0.0,
+              "panorama": false,
+              "projection": "PLANE",
+              "sequence_id": "2137806",
+              "sequence_index": 65,
+              "creator": "Contributor 31834",
+              "location_name": "Percetakan Negara, Jakarta, Indonesia, ID",
+              "accuracy_m": null,
+              "image_url": "https://storage13.openstreetcam.org/files/photo/2020/4/19/lth/2137806_1_3ddbe_16.jpg",
+              "source_url": "https://kartaview.org/map",
+              "attribution": "\u00a9 Telenav and OpenStreetCam Contributors / KartaView \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 3.464100189756144
+            },
+            {
+              "id": "617617462",
+              "provider": "kartaview",
+              "latitude": -6.193941,
+              "longitude": 106.849392,
+              "captured_at": "2020-04-08 09:16:13.000",
+              "capture_timezone": "Provider timezone unspecified",
+              "heading": 0.0,
+              "panorama": false,
+              "projection": "PLANE",
+              "sequence_id": "2105086",
+              "sequence_index": 512,
+              "creator": "Contributor 31706",
+              "location_name": "Taruna, Jakarta, Indonesia, ID",
+              "accuracy_m": null,
+              "image_url": "https://storage13.openstreetcam.org/files/photo/2020/4/8/lth/2105086_10_aeeb0_13.jpg",
+              "source_url": "https://kartaview.org/map",
+              "attribution": "\u00a9 Telenav and OpenStreetCam Contributors / KartaView \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 4.619713997777427
+            },
+            {
+              "id": "647725642",
+              "provider": "kartaview",
+              "latitude": -6.193856,
+              "longitude": 106.849396,
+              "captured_at": "2020-04-24 10:42:03.000",
+              "capture_timezone": "Provider timezone unspecified",
+              "heading": 0.0,
+              "panorama": false,
+              "projection": "PLANE",
+              "sequence_id": "2155954",
+              "sequence_index": 198,
+              "creator": "Contributor 31642",
+              "location_name": "Kwini, Jakarta, Indonesia, ID",
+              "accuracy_m": null,
+              "image_url": "https://storage13.openstreetcam.org/files/photo/2020/4/24/lth/2155954_3_c9db7_49.jpg",
+              "source_url": "https://kartaview.org/map",
+              "attribution": "\u00a9 Telenav and OpenStreetCam Contributors / KartaView \u00b7 CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "distance_m": 4.8859337366976305
+            }
+          ]
+        },
+        {
+          "provider": "panoramax",
+          "status": "no_images",
+          "positions": 0,
+          "seconds": 0.6518819519988028,
+          "reason": "Bounded metadata sample; only supported public processed CC BY-SA 4.0 assets. No complete coverage inference.",
+          "sample": []
+        }
+      ]
+    },
+    {
+      "location": "Pacific",
+      "query": {
+        "latitude": 0,
+        "longitude": -140,
+        "radius_m": 250
+      },
+      "checked_at": "2026-11-27T18:19:25.289610Z",
+      "providers": [
+        {
+          "provider": "kartaview",
+          "status": "no_images",
+          "positions": 0,
+          "seconds": 0.5080438250006409,
+          "reason": null,
+          "sample": []
+        },
+        {
+          "provider": "panoramax",
+          "status": "no_images",
+          "positions": 0,
+          "seconds": 0.0004100310034118593,
+          "reason": "Bounded metadata sample; only supported public processed CC BY-SA 4.0 assets. No complete coverage inference.",
+          "sample": []
+        }
+      ]
+    }
+  ],
+  "stage_sha256": {
+    "manila.json": "49281a6b54e6492cbf3caf33cfcbf60cb31e80eda791621b47acb8dd2c09c024",
+    "davao.json": "28ab4991f544498f106b6f5a0d291b102428bd15719b903baf6e3792cf1baeca",
+    "paris.json": "c3de33b53a5739a33adeeb02f0db60c86ec19c1ad4bb522c1addb5fbe63fb804",
+    "berlin.json": "12846dc0bc9f5c1a90bd245404d8b5a71876a4fb88879ab309b4cc72334288a1",
+    "jakarta.json": "1fc5bc286dce68da1c1d14ff0c2a49c8bd4d34a21276a013d88a86f863f92707",
+    "pacific.json": "15003c5613d16550a79363cac680fe69f7b7108cc894b47542e66ed66570b89b",
+    "asset.json": "1730081533a4571654529dbdda4c6574701a5545be3728ebbcf6e62fb5c99ef7",
+    "delivery.json": "29591472f0436ad891068e8511bfff198149e9519c5bba2681cdfa6baf34d16c"
+  },
+  "asset": {
+    "provider": "panoramax",
+    "id": "7e633654-2ea3-4de9-a06b-ceaf83265fa8",
+    "captured_at": "2025-12-02T14:01:14.560000+00:00",
+    "url": "https://panoramax.openstreetmap.fr/derivates/7e/63/36/54/2ea3-4de9-a06b-ceaf83265fa8/sd.jpg",
+    "status": 200,
+    "bytes": 274365,
+    "sha256": "20587e0439a3fce400bb8a2e9c71b615b73af69d74da99995f20bc824c072dda",
+    "content_type": "image/jpeg",
+    "cors": "*",
+    "checked_at": "2026-11-27T18:19:27.606917Z",
+    "image_saved": false
+  },
+  "delivery": [
+    {
+      "location": "Manila",
+      "provider": "kartaview",
+      "image_id": "2530173529",
+      "url": "https://storage13.openstreetcam.org/files/photo/2024/12/15/lth/10404217_93e15_675f4f7a1d5b8.jpg",
+      "checked_at": "2026-11-27T18:25:03.015333Z",
+      "error_class": "ConnectTimeout"
+    },
+    {
+      "location": "Paris",
+      "provider": "kartaview",
+      "image_id": "20258680",
+      "url": "https://storage1.openstreetcam.org/files/photo/2017/3/10/lth/53134_1d629_58c2bf1ae6ec3.jpg",
+      "checked_at": "2026-11-27T18:25:08.258394Z",
+      "error_class": "ConnectTimeout"
+    },
+    {
+      "location": "Paris",
+      "provider": "panoramax",
+      "image_id": "7e633654-2ea3-4de9-a06b-ceaf83265fa8",
+      "url": "https://panoramax.openstreetmap.fr/derivates/7e/63/36/54/2ea3-4de9-a06b-ceaf83265fa8/sd.jpg",
+      "checked_at": "2026-11-27T18:25:13.404800Z",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "content_length": "274365"
+    },
+    {
+      "location": "Berlin",
+      "provider": "kartaview",
+      "image_id": "1050328926",
+      "url": "https://storage13.openstreetcam.org/files/photo/2020/8/14/lth/2911154_d05fe_5f363424747bf.jpg",
+      "checked_at": "2026-11-27T18:25:14.149680Z",
+      "error_class": "ConnectTimeout"
+    },
+    {
+      "location": "Berlin",
+      "provider": "panoramax",
+      "image_id": "6015c1d7-ca37-49bb-879f-e5aa1cddee83",
+      "url": "https://panoramax.openstreetmap.fr/derivates/60/15/c1/d7/ca37-49bb-879f-e5aa1cddee83/sd.jpg",
+      "checked_at": "2026-11-27T18:25:19.158799Z",
+      "status": 200,
+      "content_type": "image/jpeg",
+      "content_length": "222390"
+    },
+    {
+      "location": "Jakarta",
+      "provider": "kartaview",
+      "image_id": "636732306",
+      "url": "https://storage13.openstreetcam.org/files/photo/2020/4/19/lth/2137806_1_3ddbe_16.jpg",
+      "checked_at": "2026-11-27T18:25:19.885471Z",
+      "error_class": "ConnectTimeout"
+    }
+  ],
+  "mapillary": "No own client token configured; no authenticated live verification",
+  "limitations": "Bounded point probes are not country-wide coverage. Metadata is not image delivery. No photograph used in forecasting; partial fault inventories and archived-cell gates retained.",
+  "license_reference": "FREE_SERVICES.md"
+}

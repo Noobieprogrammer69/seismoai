@@ -1,0 +1,148 @@
+[
+  {
+    "id": "ML-002",
+    "title": "Reproduce corrected RF and audit candidate failures",
+    "description": "Run saved-inference/metric audit without fitting; inspect feature/split/calibration/uncertainty contracts, distinguish evidence from failure hypotheses and specify a resource-bounded preregistered next experiment. Coordinate scientific conclusions with Seismo through Atlas.",
+    "agent": "neural",
+    "priority": 2,
+    "status": "Ready",
+    "dependencies": [],
+    "scope": [
+      "docs/agent-office/reviews/ML-002.md",
+      "artifacts/reports/nextgen-reference-audit.json"
+    ],
+    "acceptance": [
+      "Concrete findings with source references and actual command outcomes",
+      "No fabricated experiments, coverage or agent activity",
+      "Independent Sentinel review before Atlas completes task"
+    ],
+    "documentation": [
+      "AGENTS.md",
+      "PROGRESS.md",
+      "docs/agent-office/WORKFLOW.md",
+      "docs/agent-office/SPRINT_20261128.md"
+    ],
+    "tests": [
+      "Focused read-only audit; exact evidence report"
+    ],
+    "limitations": [
+      "Not a comprehensive certification; distinguish source inspection from runtime evidence"
+    ]
+  },
+  {
+    "id": "GEO-002",
+    "title": "Audit globe Street geology and underground workflows",
+    "description": "Inspect actual Atlas screenshots/current source and prior real rendering evidence. Audit one-renderer globe/2D navigation, global/PH/EFSM fault separation, tectonic plates, Street provider/coordinate/credit limits, historical/depth tools and missing scientific layers. No downloads or code edits; report prioritized concrete findings and bounded next slice.",
+    "agent": "terra",
+    "priority": 2,
+    "status": "Ready",
+    "dependencies": [],
+    "scope": [
+      "docs/agent-office/reviews/GEO-002.md"
+    ],
+    "acceptance": [
+      "Concrete findings with source references and actual command outcomes",
+      "No fabricated experiments, coverage or agent activity",
+      "Independent Sentinel review before Atlas completes task"
+    ],
+    "documentation": [
+      "AGENTS.md",
+      "PROGRESS.md",
+      "docs/agent-office/WORKFLOW.md",
+      "docs/agent-office/SPRINT_20261128.md"
+    ],
+    "tests": [
+      "Focused read-only audit; exact evidence report"
+    ],
+    "limitations": [
+      "Not a comprehensive certification; distinguish source inspection from runtime evidence"
+    ]
+  },
+  {
+    "id": "DATA-002",
+    "title": "Audit scientific data coverage and provenance",
+    "description": "Audit acquisition bounds/hash/provenance/revision separation, global regional export isolation, completeness limitations and resumability. Inspect existing manifests without redownloading or training. Research one appropriate free licensed next data slice and distinguish verified source rights from implementation.",
+    "agent": "nexus",
+    "priority": 2,
+    "status": "Ready",
+    "dependencies": [],
+    "scope": [
+      "docs/agent-office/reviews/DATA-002.md"
+    ],
+    "acceptance": [
+      "Concrete findings with source references and actual command outcomes",
+      "No fabricated experiments, coverage or agent activity",
+      "Independent Sentinel review before Atlas completes task"
+    ],
+    "documentation": [
+      "AGENTS.md",
+      "PROGRESS.md",
+      "docs/agent-office/WORKFLOW.md",
+      "docs/agent-office/SPRINT_20261128.md"
+    ],
+    "tests": [
+      "Focused read-only audit; exact evidence report"
+    ],
+    "limitations": [
+      "Not a comprehensive certification; distinguish source inspection from runtime evidence"
+    ]
+  },
+  {
+    "id": "OPS-002",
+    "title": "Audit performance security and resource recovery",
+    "description": "Read-only review of actual local runtime/resource snapshots and source for scheduler, admin/auth/network budgets, API query failure bounds, container limits and interruption recovery. Preserve external OFFICE-002. No OS/config/process/service changes or dependency installs; report practical local risks and highest bounded fix.",
+    "agent": "forge",
+    "priority": 2,
+    "status": "Ready",
+    "dependencies": [],
+    "scope": [
+      "docs/agent-office/reviews/OPS-002.md"
+    ],
+    "acceptance": [
+      "Concrete findings with source references and actual command outcomes",
+      "No fabricated experiments, coverage or agent activity",
+      "Independent Sentinel review before Atlas completes task"
+    ],
+    "documentation": [
+      "AGENTS.md",
+      "PROGRESS.md",
+      "docs/agent-office/WORKFLOW.md",
+      "docs/agent-office/SPRINT_20261128.md"
+    ],
+    "tests": [
+      "Focused read-only audit; exact evidence report"
+    ],
+    "limitations": [
+      "Not a comprehensive certification; distinguish source inspection from runtime evidence"
+    ]
+  },
+  {
+    "id": "SCI-002",
+    "title": "Review observation cutoff and scientific research priorities",
+    "description": "Independently review API-002 temporal exclusion and scientific interpretation; review Neural findings, frozen aftershock/competition protocols, completeness, ETAS/hybrid/NPP/calibration/uncertainty and prospective evaluation. Record grounded next protocol and no promotion claims. Approve/reject API-002 with matching source evidence, no inference edits/refit.",
+    "agent": "seismo",
+    "priority": 2,
+    "status": "Ready",
+    "dependencies": [],
+    "scope": [
+      "docs/agent-office/reviews/SCI-002.md"
+    ],
+    "acceptance": [
+      "Concrete findings with source references and actual command outcomes",
+      "No fabricated experiments, coverage or agent activity",
+      "Independent Sentinel review before Atlas completes task"
+    ],
+    "documentation": [
+      "AGENTS.md",
+      "PROGRESS.md",
+      "docs/agent-office/WORKFLOW.md",
+      "docs/agent-office/SPRINT_20261128.md"
+    ],
+    "tests": [
+      "Focused read-only audit; exact evidence report"
+    ],
+    "limitations": [
+      "Not a comprehensive certification; distinguish source inspection from runtime evidence"
+    ]
+  }
+]

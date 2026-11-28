@@ -1,0 +1,33 @@
+{
+  "id": "OPS-004",
+  "title": "Restore reviewed worker after the resource gate recovers",
+  "description": "Final source/API/web integration passed all gates, but repeated post-QA worker-start snapshots stayed below the1500MiB policy (1359,1346,1344,1058). Keep worker paused until a fresh gate passes; do not change policy or unrelated workloads. Then verify the already-built reviewed scheduler source/image, start only the existing project worker, capture a fresh heartbeat with automatic_training.enabled=false and exactly sync/forecast/competition/evaluate periods, and independently review runtime evidence. No research fit, promotion, historical redownload, frozen identity change or paid resource.",
+  "agent": "forge",
+  "priority": 1,
+  "status": "Ready",
+  "dependencies": [
+    "OPS-003",
+    "QA-002"
+  ],
+  "scope": [
+    "docs/agent-office/reviews/OPS-004.md"
+  ],
+  "acceptance": [
+    "Fresh1500MiB/3GiB gate passes before claim and startup",
+    "Existing reviewed scheduler source/image identity matches OPS-003",
+    "Actual fresh running heartbeat explicitly disables training and preserves four periods",
+    "API/web remain healthy; no unrelated process or OS change",
+    "Sentinel independently verifies runtime evidence before Atlas completion"
+  ],
+  "documentation": [
+    "PROGRESS.md",
+    "docs/agent-office/SPRINT_20261128.md"
+  ],
+  "tests": [
+    "Read-only source/image/heartbeat checks; existing full source gates already pass"
+  ],
+  "limitations": [
+    "Currently blocked by actual available RAM, not an approval",
+    "Never synthesize a running heartbeat or launch past a failed gate"
+  ]
+}

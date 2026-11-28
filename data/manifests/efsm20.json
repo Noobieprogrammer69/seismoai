@@ -1,0 +1,33 @@
+{
+  "dataset": "European Fault-Source Model 2020 crustal source top edges",
+  "provider": "INGV / Basili et al.",
+  "source_url": "https://seismofaults.eu/efsm20",
+  "query_url": "https://services.seismofaults.eu/EFSM20/ows?service=WFS&version=2.0.0&request=GetFeature&typeNames=EFSM20%3Aefsm20_cf_top&outputFormat=application%2Fjson&srsName=EPSG%3A4326&count=2000",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "publication": "EFSM20 dataset (2022); method Basili et al. (2024)",
+  "reference": "https://doi.org/10.13127/efsm20",
+  "method_reference": "https://doi.org/10.5194/nhess-24-3945-2024",
+  "downloaded_at": "2026-11-27T03:48:49.199288Z",
+  "version": "EFSM20",
+  "records": 1248,
+  "query": {
+    "service": "WFS",
+    "version": "2.0.0",
+    "request": "GetFeature",
+    "typeNames": "EFSM20:efsm20_cf_top",
+    "outputFormat": "application/json",
+    "srsName": "EPSG:4326",
+    "count": 2000
+  },
+  "source_response_timestamp": "2026-11-27T03:48:46.088Z",
+  "raw_path": "data/raw/geology/efsm20-cf-top.geojson",
+  "sha256": "508db968fe44ade1fc41105aa67dc4826044ba473d47ef6918dfa254b3d28d86",
+  "notice_path": "data/raw/geology/EFSM20_README.txt",
+  "notice_sha256": "d43cc09ecd86f8439652c0f1616eeb1b82de34e41792764b841bfa62bfa34a8b",
+  "processed_path": "data/processed/geology/efsm20-models.geojson",
+  "processed_sha256": "060e6d010f452780ae6afb0a775c69ea00d73f29bd71bf51275d50709b89e70e",
+  "processing_version": "efsm20-context-1",
+  "geometry_role": "modeled_top_edge_horizontal_projection",
+  "limitations": "Continental fault-source models, not measured surface traces. Top edges may be buried. Separate from GEM and fault-distance calculations. Source interpretations may overlap. No completeness, rupture timing, forecast skill or site-safety assertion. Original source parameters retained; maximum modeled magnitude is not a prediction."
+}

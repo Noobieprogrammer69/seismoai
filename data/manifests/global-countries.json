@@ -1,0 +1,13 @@
+{
+  "dataset": "Natural Earth country context",
+  "provider": "Natural Earth",
+  "source_url": "https://github.com/nvkelso/natural-earth-vector",
+  "license": "Public domain",
+  "downloaded_at": "2026-11-26T07:41:53.738611+00:00",
+  "sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+  "raw_path": "data/raw/ui-country-extents.geojson",
+  "processed_path": "data/processed/geology/countries.geojson",
+  "processed_sha256": "b85156251c132b4dabb80ec0ac14169e1de1b33fc54305d6f348f40ea9788509",
+  "records": 177,
+  "limitations": "1:110m generalized political context; not authoritative borders; offshore EEZ not included."
+}

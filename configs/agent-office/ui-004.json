@@ -1,0 +1,14 @@
+{
+  "id": "UI-004",
+  "title": "Make the real-catalog browser check wait for catalog readiness",
+  "description": "Sentinel full run found the first dashboard check treats MapLibre initial empty GeoJSON loaded as API catalog readiness, then times out on event rows. Preserve failure evidence and all geography/selection assertions. Register a bounded actual catalog-response/readiness wait before navigation, validate the real response/status/records and record timings; do not mock data, force interactions, weaken assertions or globally inflate timeouts. Test-only correction after independent diagnosis, no production data/code changes.",
+  "agent": "pixel",
+  "priority": 1,
+  "status": "Backlog",
+  "dependencies": [],
+  "scope": ["apps/web/tests/dashboard.spec.ts"],
+  "acceptance": ["Await actual requested catalog readiness rather than initial empty map-source state", "Original real geography/selection assertions retained", "Finite timeout and actual response evidence", "Independent Sentinel rerun and review"],
+  "documentation": ["PROGRESS.md", "docs/agent-office/SPRINT_20261128.md"],
+  "tests": ["Scoped lint/typecheck", "Independent real rendered regression"],
+  "limitations": ["Map source loading and API completion are distinct", "Not a production latency improvement or mocked verification"]
+}

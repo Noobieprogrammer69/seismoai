@@ -1,0 +1,22 @@
+{
+  "dataset": "OpenFreeMap dark/positron styles",
+  "provider": "OpenFreeMap / OpenMapTiles / OpenStreetMap",
+  "source_url": "https://openfreemap.org/quick_start/",
+  "downloaded_at": "2026-11-26T07:45:09.201770+00:00",
+  "license": "See apps/web/public/maps/LICENSES.md; ODbL map data, BSD code, CC BY design",
+  "format": "MapLibre style JSON",
+  "files": [
+    {
+      "file": "data/raw/ui-openfreemap-dark.json",
+      "sha256": "80470afeea5066061d0e01cf60705a38cd3b1102bf39236b885bdcc88e69ecef"
+    },
+    {
+      "file": "data/raw/ui-openfreemap-light.json",
+      "sha256": "c94a5b724dfdfed6c63ba17f4d64c63b4b8ca834394bd8f684f817d19d0409b2"
+    }
+  ],
+  "limitations": [
+    "Online tile/glyph/sprite service required; no SLA",
+    "No satellite or terrain provider configured"
+  ]
+}

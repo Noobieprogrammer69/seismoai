@@ -1,0 +1,37 @@
+{
+  "dataset": "USGS ComCat catalog",
+  "provider": "USGS",
+  "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=1989-01-01T00%3A00%3A00&endtime=1989-07-02T12%3A00%3A00&minmagnitude=4.5&eventtype=earthquake&format=geojson&orderby=time-asc&limit=20000",
+  "license": "USGS-authored data are public domain in the US; contributing networks may have additional terms. See DATA_SOURCES.md.",
+  "downloaded_at": "2026-11-27T02:00:53.878732Z",
+  "processed_at": "2026-11-27T02:00:53.878743Z",
+  "query": {
+    "starttime": "1989-01-01T00:00:00",
+    "endtime": "1989-07-02T12:00:00",
+    "minmagnitude": 4.5,
+    "eventtype": "earthquake",
+    "scope": "global"
+  },
+  "checksum_sha256": "b459878eafd690d53ba884c1b1018b4010684e7695164a2123ca3840e502a435",
+  "raw_file": "data/raw/usgs-b459878eafd690d53ba884c1b1018b4010684e7695164a2123ca3840e502a435.geojson",
+  "record_count": 2037,
+  "format": "GeoJSON",
+  "processing_version": "0.1.0",
+  "limitations": [
+    "Retrospective preferred solutions; original publication times unavailable",
+    "M4 download floor truncates completeness estimation below M4",
+    "Mixed magnitude scales are not homogenized"
+  ],
+  "statistics": {
+    "received": 2037,
+    "inserted": 1964,
+    "revised": 0,
+    "unchanged": 73,
+    "rejected": 0,
+    "excluded_type": 0
+  },
+  "covered_time": [
+    "1989-01-01T04:31:52.820000",
+    "1989-07-02T08:49:05.280000"
+  ]
+}

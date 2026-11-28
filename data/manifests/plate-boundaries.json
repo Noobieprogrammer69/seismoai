@@ -1,0 +1,21 @@
+{
+  "dataset": "plate-boundaries",
+  "provider": "Bird (2003); Ahlenius / Nordpil conversion (2014)",
+  "source_url": "https://raw.githubusercontent.com/fraxen/tectonicplates/339b0c56563c118307b1f4542703047f5f698fae/GeoJSON/PB2002_boundaries.json",
+  "license": "ODC-By 1.0",
+  "license_url": "https://raw.githubusercontent.com/fraxen/tectonicplates/339b0c56563c118307b1f4542703047f5f698fae/LICENSE.md",
+  "license_sha256": "aca5f9e92e61843413b9297659af2eef552eb38fef39eae2f701566d985de36c",
+  "version": "339b0c56563c118307b1f4542703047f5f698fae",
+  "downloaded_at": "2026-11-26T15:12:32.816802+00:00",
+  "raw_path": "data/raw/geology/plate-boundaries-339b0c56563c118307b1f4542703047f5f698fae.json",
+  "sha256": "42b3e0876a7e40f133e958ba7ab85f8851b5c693a046fbc3b138e7751863d92a",
+  "records": 241,
+  "original_records": 241,
+  "format": "GeoJSON WGS84",
+  "processed_path": "data/processed/geology/plate-boundaries.geojson",
+  "processed_sha256": "a903249fa39ecdf28aaf9ec48cbebab3c374703a5de73064b43fd2225ca7604e",
+  "processing_version": "geology-2",
+  "geographic_region": "Global",
+  "publication": "PB2002; paper 2003; conversion 2014",
+  "limitations": "Reference-scale mapping, incomplete inventory; no parcel precision, rupture attribution, hazard zones or rupture timing. Segment lengths are mapped geometry, not future rupture length."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "UI-005",
+  "title": "Correct observational overview scope and magnitude labels",
+  "description": "Sentinel screenshot proves default Worldwide overview still says PHILIPPINES and Recorded M4.0+ while actual query body describes global M4.5+. Derive observational scope from actual bounds and magnitude/map limit labels from explicit API response metadata, never prose parsing or guessed completeness. Preserve region-specific real-data tests, comparisons, actual geography, chart lifecycle and unavailable/loading states; add real global and regional label verification.",
+  "agent": "pixel",
+  "priority": 1,
+  "status": "Ready",
+  "dependencies": [],
+  "scope": ["apps/web/components/overview-workspace.tsx", "apps/web/tests/intelligence-geology.spec.ts"],
+  "scientific_review_required": true,
+  "acceptance": ["Global view never carries Philippine-only heading", "Count/map labels match actual applied observation threshold", "Missing metadata never fabricates a threshold", "Regional assertions retained against real response", "Independent rendered Sentinel and Seismo review"],
+  "documentation": ["PROGRESS.md", "docs/agent-office/SPRINT_20261128.md"],
+  "tests": ["Scoped lint/typecheck", "Production web build", "Real global/regional rendered verification"],
+  "limitations": ["No new forecast region, completeness or shaking claim", "No new product page or provider change"]
+}

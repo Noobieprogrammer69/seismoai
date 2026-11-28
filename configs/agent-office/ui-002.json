@@ -1,0 +1,19 @@
+{
+  "id": "UI-002",
+  "title": "Keep map catalog context readable beside source attribution",
+  "description": "Atlas fully loaded screenshot sprint-loaded-light.png confirms expanded native MapLibre attribution covers the catalog scope/status footer at desktop width. Pixel audits the actual rendered screenshots and source, fixes the overlap using a narrow layout change, and checks both themes, desktop/tablet/phone plus Street minimap. Preserve all attribution links/credits, one mounted renderer and source data. Record any duplicated-navigation or forecast-recovery findings for later work.",
+  "agent": "pixel",
+  "priority": 2,
+  "status": "Ready",
+  "dependencies": [],
+  "scope": ["apps/web/app/globals.css", "apps/web/tests/map-attribution.spec.ts"],
+  "acceptance": [
+    "Native source attribution remains visible, expandable and linked",
+    "Catalog context footer and attribution rectangles do not overlap in real loaded desktop/tablet/phone views",
+    "Retain single renderer and Street minimap layout; no map sources recreated for clock ticks",
+    "Independent Sentinel review and sequential web production build/rendered validation"
+  ],
+  "documentation": ["AGENTS.md", "PROGRESS.md", "docs/agent-office/WORKFLOW.md", "docs/agent-office/SPRINT_20261128.md"],
+  "tests": ["make lint", "Sequential web production build", "Software-rendered layout regression and Street regression"],
+  "limitations": ["No geographic provider or source attribution change", "No new scientific/model functionality"]
+}

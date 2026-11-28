@@ -1,0 +1,20 @@
+{
+  "dataset": "Natural Earth 1:110m country polygons, regional context subset",
+  "provider": "Natural Earth",
+  "source_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
+  "license": "Public domain; https://www.naturalearthdata.com/about/terms-of-use/",
+  "downloaded_at": "2026-11-26T06:23:22.891968Z",
+  "raw_sha256": "6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f",
+  "processed_sha256": "2fed2b7242f618e8b2a667bdecb3b1a3869c1b7cd37dcac5411143e79702c355",
+  "raw_records": 177,
+  "processed_records": 20,
+  "format": "GeoJSON",
+  "selection_bounds": [
+    90,
+    -15,
+    150,
+    40
+  ],
+  "processing_version": "0.1.0",
+  "limitations": "Generalized context polygons. Not a fault/hazard layer or authoritative territorial-boundary map."
+}

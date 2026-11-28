@@ -1,0 +1,16 @@
+{
+  "dataset": "ComCat event-associated product metadata",
+  "provider": "USGS / named contributing networks",
+  "event_id": "us6000jllz",
+  "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventid=us6000jllz",
+  "downloaded_at": "2026-11-28T13:13:35.564280Z",
+  "provider_updated_at": "2026-04-13T23:32:30.032000Z",
+  "raw_path": "data/raw/event-products/us6000jllz/13361ad7cd54e6df126be8aa82030e7bf823e2175a7502c1aee0e687e2925baa.json",
+  "sha256": "13361ad7cd54e6df126be8aa82030e7bf823e2175a7502c1aee0e687e2925baa",
+  "bytes": 90716,
+  "license": "USGS-authored data public domain; contributor rights and credits retained; linked contents not redistributed",
+  "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+  "format": "USGS GeoJSON Detail",
+  "processing_version": "event-products-1",
+  "limitations": "Current available provider product versions plus locally observed catalog revisions; not a complete historical publication archive. Product creation/update, local acquisition and earthquake origin times are different. Products can be revised or withdrawn. Third-party content retains its own rights. No causative fault assignment or SeismoAI emergency advisory."
+}

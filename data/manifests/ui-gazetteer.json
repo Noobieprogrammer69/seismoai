@@ -1,0 +1,11 @@
+{
+  "dataset": "Natural Earth 1:10m populated places simple",
+  "provider": "Natural Earth",
+  "source_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_populated_places_simple.geojson",
+  "license": "Public domain https://www.naturalearthdata.com/about/terms-of-use/",
+  "downloaded_at": "2026-11-26T07:25:04.789623+00:00",
+  "raw_sha256": "fd3fa867a320cbd5c5b6bb5bc550afeec2939fb2cef688e508007282a55ac42f",
+  "records": 7342,
+  "processing": "Selected place name, country, region and original coordinates; no geometry approximations",
+  "raw_file": "data/raw/ui-gazetteer.geojson"
+}

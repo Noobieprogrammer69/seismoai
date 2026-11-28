@@ -1,0 +1,24 @@
+{
+  "dataset": "NASA GIBS Blue Marble Shaded Relief and Bathymetry (MODIS)",
+  "provider": "NASA EOSDIS GIBS",
+  "source_url": "https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/wmts.cgi?SERVICE=WMTS&REQUEST=GetCapabilities",
+  "layer": "BlueMarble_ShadedRelief_Bathymetry",
+  "format": "JPEG raster WMTS EPSG:3857",
+  "license": "NASA Earth imagery reuse policy; acknowledge NASA GIBS / EOSDIS, no endorsement",
+  "license_url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+  "verified_at": "2026-11-27",
+  "tile_matrix": "GoogleMapsCompatible_Level8",
+  "maximum_native_zoom": 8,
+  "native_tile_equatorial_pixel_spacing_metres": 611.49622628141,
+  "coverage": [
+    -180,
+    -85.051129,
+    180,
+    85.051129
+  ],
+  "capabilities_path": "data/raw/geology/nasa-gibs-capabilities.xml",
+  "capabilities_sha256": "5914af471b51c48f1bb7f2dc22a1ed5f8c29ab8a05c9c1ebe418ccedd46f325f",
+  "imagery_dates": "Historical static composite. This WMTS layer has no time dimension; exact per-pixel acquisition dates are unavailable in capabilities. Blue Marble Next Generation context uses 2004 monthly MODIS composites. Not a live satellite feed.",
+  "limitations": "Shaded-relief/bathymetry imagery is not a measured 3D terrain surface. Raster poles outside Mercator extent are unavailable. At zoom >8 imagery is overscaled, not newly detailed.",
+  "documentation": "https://nasa-gibs.github.io/gibs-api-docs/access-basics/"
+}

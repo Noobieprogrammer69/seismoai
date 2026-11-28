@@ -1,0 +1,9 @@
+FROM node:26-bookworm-slim
+RUN apt-get update && apt-get install -y --no-install-recommends chromium ca-certificates && rm -rf /var/lib/apt/lists/*
+WORKDIR /app
+COPY apps/web/package.json apps/web/package-lock.json ./
+RUN npm ci --ignore-scripts --no-fund --no-audit
+COPY apps/web/playwright.config.ts ./
+COPY apps/web/tests ./tests
+ENV PLAYWRIGHT_BASE_URL=http://web:3000 PLAYWRIGHT_CHROMIUM_EXECUTABLE=/usr/bin/chromium
+CMD ["npm", "run", "test:e2e"]

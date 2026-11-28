@@ -1,0 +1,2 @@
+# Optional, install in addition to requirements.lock. Not required for SQLite.
+psycopg[binary]==3.3.9

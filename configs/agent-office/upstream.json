@@ -1,0 +1,17 @@
+{
+  "provider": "bas3line/agent-office",
+  "repository": "https://github.com/bas3line/agent-office",
+  "website": "https://theagentoffice.xyz/",
+  "version": "0.3.0",
+  "git_commit": "169b5490b8cf42f4e89e079ae2ae6b3b96d15137",
+  "npm_integrity": "sha512-Y/0zEIIBNlQjINmD/FX6DhXxvcadOipN6HUjJYEyQT0mzivbmA1lyE2pt1Ggq2B34kToZa/APBiU3IUGEWtKtw==",
+  "license": "MIT",
+  "install_scripts_executed": false,
+  "optional_dependencies_installed": false,
+  "source_sha256": {
+    "README.md": "4d3bfa32787fc20470005fcd2cc956eb23bf2f5a4591f2e31ed1e241febaf49d",
+    "LICENSE": "c388db48dcbcc40f64648e701efaf1f268134486f3c8980f45f142d24541d97b",
+    "package.json": "3efcff0ef882d40b6a091681464c1b44d7f8bec2aae2e07dfb475916706ec3df",
+    "dist/cli.js": "c478a9edd1b1d81f019be48eadfcb38a7adbd864c20cd454589e3db675324f59"
+  }
+}

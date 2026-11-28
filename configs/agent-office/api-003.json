@@ -1,0 +1,15 @@
+{
+  "id": "API-003",
+  "title": "Reproduce and bound Underground and quality observation cutoffs",
+  "description": "Terra GEO-002 found source-only calls to rows_in without end in geography.cross_section and quality. Reproduce future-origin contamination in isolated fixtures, capture one observation clock, filter before candidate limiting while retaining exact-cutoff observations and historical/replay semantics. Review other geography observation call sites without changing frozen inference. No production dataset edits.",
+  "agent": "core",
+  "priority": 1,
+  "status": "Backlog",
+  "dependencies": [],
+  "scope": ["seismoai/geography.py", "tests/test_geography_cutoff.py"],
+  "scientific_review_required": true,
+  "acceptance": ["Regression establishes original behavior", "Future origins excluded before caps", "Boundary, depth, dateline and source preservation remain correct", "Independent Sentinel and Seismo approvals"],
+  "documentation": ["PROGRESS.md", "docs/agent-office/reviews/GEO-002.md"],
+  "tests": ["Targeted isolated regression", "make test", "Supported Docker pytest", "make lint"],
+  "limitations": ["Source inspection only until reproduced", "Not historical publication reconstruction or forecasting"]
+}

@@ -1,0 +1,11 @@
+{
+  "max_active_tasks": 1,
+  "min_available_mb": 1500,
+  "min_disk_free_gb": 3,
+  "max_research_threads": 2,
+  "parallel_heavy_jobs": 1,
+  "max_task_minutes": 45,
+  "automatic_public_model_promotion": false,
+  "automatic_agent_restart": false,
+  "public_notifications": false
+}

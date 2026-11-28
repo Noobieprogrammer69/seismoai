@@ -1,0 +1,11 @@
+import { copyFileSync, mkdirSync } from 'node:fs';
+import { createRequire } from 'node:module';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+const require = createRequire(import.meta.url);
+const packageRoot = dirname(require.resolve('maplibre-gl/package.json'));
+const output = fileURLToPath(new URL('../public/vendor/', import.meta.url));
+mkdirSync(output, { recursive: true });
+copyFileSync(join(packageRoot, 'dist/maplibre-gl-worker.mjs'), join(output, 'maplibre-gl-worker.mjs'));
+copyFileSync(join(packageRoot, 'LICENSE.txt'), join(output, 'MAPLIBRE-LICENSE.txt'));
+console.log('Prepared same-origin MapLibre worker and license.');

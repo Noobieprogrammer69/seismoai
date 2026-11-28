@@ -1,0 +1,41 @@
+{
+  "dataset": "USGS ComCat catalog",
+  "provider": "USGS",
+  "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?minlatitude=3&maxlatitude=23&minlongitude=115&maxlongitude=129&minmagnitude=4.0&eventtype=earthquake&updatedafter=2026-11-26T18%3A57%3A09.303167&starttime=1900-01-01T00%3A00%3A00&endtime=2026-11-27T19%3A02%3A13.626494&format=geojson&orderby=time-asc&limit=15000&offset=1",
+  "license": "USGS-authored data are public domain in the US; contributing networks may have additional terms. See DATA_SOURCES.md.",
+  "downloaded_at": "2026-11-27T19:02:14.667567Z",
+  "processed_at": "2026-11-27T19:02:14.667583Z",
+  "query": {
+    "minlatitude": 3,
+    "maxlatitude": 23,
+    "minlongitude": 115,
+    "maxlongitude": 129,
+    "minmagnitude": 4.0,
+    "eventtype": "earthquake",
+    "updatedafter": "2026-11-26T18:57:09.303167",
+    "starttime": "1900-01-01T00:00:00",
+    "endtime": "2026-11-27T19:02:13.626494"
+  },
+  "checksum_sha256": "0283f8a0f0d3b0c1bd94b192c30c96a918489dc73f1ef83d215e644991f1d1e5",
+  "raw_file": "data/raw/usgs-0283f8a0f0d3b0c1bd94b192c30c96a918489dc73f1ef83d215e644991f1d1e5.geojson",
+  "record_count": 4,
+  "format": "GeoJSON",
+  "processing_version": "0.1.0",
+  "limitations": [
+    "Retrospective preferred solutions; original publication times unavailable",
+    "M4 download floor truncates completeness estimation below M4",
+    "Mixed magnitude scales are not homogenized"
+  ],
+  "statistics": {
+    "received": 4,
+    "inserted": 0,
+    "revised": 0,
+    "unchanged": 4,
+    "rejected": 0,
+    "excluded_type": 0
+  },
+  "covered_time": [
+    "2026-06-07T23:37:41.970000",
+    "2026-11-14T01:26:58.072000"
+  ]
+}

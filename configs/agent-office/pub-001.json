@@ -1,0 +1,15 @@
+{
+  "id": "PUB-001",
+  "title": "Prepare source-only GitHub backup without push or deployment",
+  "description": "Owner-authorized publication preparation only: preserve local datasets/models and managed Git, harden exclusions, document setup/reproduction/licensing and create an audited separate source export. No remote/push/hosting/training/new feature work.",
+  "agent": "atlas",
+  "priority": 1,
+  "status": "Ready",
+  "dependencies": [],
+  "scope": [".gitignore", ".dockerignore", ".github/workflows/ci.yml", "README.md", "GITHUB_SETUP.md", "NOTICE.md", "RESUME.md", "scripts/prepare_github.py", "tests/test_github_publication.py", "docs/LOCAL_SETUP.md", "docs/REPRODUCIBILITY.md", "docs/screenshots/global-overview.png"],
+  "scientific_review_required": false,
+  "acceptance": ["No original dataset/model/private configuration deleted or exported", "Zero unresolved selected-file secret/size findings", "Fresh export has no Git history or remote", "Independent Sentinel packaging/security review", "Saved owner upload instructions; no push or deployment; pause assignments"],
+  "documentation": ["PROGRESS.md", "TASK_BOARD.md", "docs/agent-office/TASK_BOARD.md", "docs/PUBLICATION_REVIEW.md"],
+  "tests": ["Publication boundary regressions", "make test and supported fallback when required", "make lint", "Export byte hash equality"],
+  "limitations": ["Heuristic secret scan is not a guarantee", "No project-wide source license selected", "GitHub source backup excludes scientific artifacts"]
+}

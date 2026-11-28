@@ -1,0 +1,15 @@
+{
+  "query": {
+    "minlatitude": 3,
+    "maxlatitude": 23,
+    "minlongitude": 115,
+    "maxlongitude": 129,
+    "minmagnitude": 4.0,
+    "eventtype": "earthquake",
+    "updatedafter": "2026-11-26T02:36:08.958567",
+    "starttime": "1900-01-01T00:00:00",
+    "endtime": "2026-11-27T02:41:14.329596"
+  },
+  "count": 8,
+  "completed_at": "2026-11-27T02:41:15.059444"
+}

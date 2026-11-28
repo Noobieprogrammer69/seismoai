@@ -1,0 +1,21 @@
+{
+  "dataset": "gem-faults",
+  "provider": "GEM / Styron & Pagani (2020)",
+  "source_url": "https://raw.githubusercontent.com/GEMScienceTools/gem-global-active-faults/56816508ad92fd6846dad1163b1c8c01376a2cd1/geojson/gem_active_faults.geojson",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://raw.githubusercontent.com/GEMScienceTools/gem-global-active-faults/56816508ad92fd6846dad1163b1c8c01376a2cd1/LICENSE.txt",
+  "license_sha256": "2baa3b754cbd61f19a14c354a38e6521d306412367195a4bb0cad030ca16d9bd",
+  "version": "56816508ad92fd6846dad1163b1c8c01376a2cd1",
+  "downloaded_at": "2026-11-26T15:12:32.181505+00:00",
+  "raw_path": "data/raw/geology/gem-faults-56816508ad92fd6846dad1163b1c8c01376a2cd1.json",
+  "sha256": "603513086b4693de6008e3444959995c34683b30dac291856340522a76d8505e",
+  "records": 116,
+  "original_records": 16195,
+  "format": "GeoJSON WGS84",
+  "processed_path": "data/processed/geology/gem-faults.geojson",
+  "processed_sha256": "b0911be7a792e7c3a52b9cc76b69aa9d4a840b1073417559cc1372bd1ffc717a",
+  "processing_version": "geology-2",
+  "geographic_region": "GEM Philippines constituent only; overlapping regional/global compilations excluded",
+  "publication": "2020 compilation; constituent mapping dates vary",
+  "limitations": "Reference-scale mapping, incomplete inventory; no parcel precision, rupture attribution, hazard zones or rupture timing. Segment lengths are mapped geometry, not future rupture length."
+}

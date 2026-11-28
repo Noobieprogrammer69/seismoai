@@ -1,0 +1,33 @@
+{
+  "id": "PUB-002",
+  "title": "Keep source checkpoint compatible with publication privacy exclusions",
+  "description": "Publication-only followup: legacy helper explicit git add failed on newly ignored .vscode. Filter checkpoint candidates through actual Git ignore rules, without force-adding private config or changing old history.",
+  "agent": "atlas",
+  "priority": 1,
+  "status": "Ready",
+  "dependencies": [
+    "PUB-001"
+  ],
+  "scope": [
+    "scripts/checkpoint_source.py"
+  ],
+  "scientific_review_required": false,
+  "acceptance": [
+    "Ignored private config remains local and unstaged",
+    "Fresh temporary checkpoint succeeds and second run is idempotent",
+    "Independent Sentinel source/behavior review",
+    "Refresh final owner source export; no push or feature work"
+  ],
+  "documentation": [
+    "PROGRESS.md",
+    "docs/PUBLICATION_REVIEW.md"
+  ],
+  "tests": [
+    "Scoped Ruff",
+    "Temporary source checkpoint integration with ignored editor config"
+  ],
+  "limitations": [
+    "No original Git/history rewrite",
+    "No app/model source changes"
+  ]
+}

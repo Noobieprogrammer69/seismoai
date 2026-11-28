@@ -1,0 +1,29 @@
+{
+  "id": "SCI-003",
+  "title": "Review final region readiness and observational scope metadata",
+  "description": "Independently review the final UI-003 source after a bounded prehydration Region-control safeguard. Confirm original whole-cell/configuration/UTC/probability gates and frozen model identities remain intact. Reapprove only UI-003 against final source; preserve SCI-002 evidence used by other completed reviews. Also independently review API-004 applied minimum metadata and UI-005 actual global/regional scope/threshold labels, recording separate source-bound approvals. Preserve prior SCI-002 report unchanged.",
+  "agent": "seismo",
+  "priority": 1,
+  "status": "Backlog",
+  "dependencies": [],
+  "scope": [
+    "docs/agent-office/reviews/SCI-003.md"
+  ],
+  "acceptance": [
+    "Source-bound review of final UI-003",
+    "No scientific contract weakened by readiness changes",
+    "No invented causal or performance claim",
+    "Independent Sentinel review of report"
+  ],
+  "documentation": [
+    "PROGRESS.md",
+    "docs/agent-office/reviews/SCI-002.md"
+  ],
+  "tests": [
+    "Read-only source/hash review; no fit"
+  ],
+  "limitations": [
+    "Runtime verification remains Sentinel responsibility",
+    "No new model, prediction or skill claim"
+  ]
+}

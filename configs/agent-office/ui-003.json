@@ -1,0 +1,20 @@
+{
+  "id": "UI-003",
+  "title": "Recover the archived forecast configuration and show its actual validity period",
+  "description": "The default global Forecast view is unsupported and has no direct path to the actual archived regional configuration. Add a compact source-bound action restoring the original archive's existing supported region/model/threshold/horizon/grid using actual archive metadata and whole cell bounds, while preserving one map renderer. Never infer a new supported region or issue a forecast. Replace misleading relative 'next N days' narrative with the absolute archived validity period. No clock tick may recreate chart/map sources. Missing or unsupported archive metadata must not enable this action.",
+  "agent": "pixel",
+  "priority": 2,
+  "status": "Ready",
+  "dependencies": [],
+  "scope": ["apps/web/components/dashboard.tsx", "apps/web/components/monitoring-workspace.tsx", "apps/web/tests/forecast-archive.spec.ts"],
+  "scientific_review_required": true,
+  "acceptance": [
+    "Unsupported global configuration offers recovery only when the preserved archive exactly matches an existing supported configuration/region",
+    "Action restores real archive controls and whole cells with same mounted map, camera navigation to actual coverage and no extrapolation",
+    "Copy identifies archived absolute validity, not a rolling new forecast",
+    "Missing/malformed archive remains honestly unavailable; Seismo and Sentinel independently review"
+  ],
+  "documentation": ["AGENTS.md", "PROGRESS.md", "docs/agent-office/WORKFLOW.md"],
+  "tests": ["make lint", "Sequential web production build", "Software browser tests of real archive recovery and unavailable metadata"],
+  "limitations": ["Existing legacy archive limitations remain", "No new model, forecast issue, radius/region aggregation or prospective skill"]
+}

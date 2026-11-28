@@ -1,0 +1,37 @@
+{
+  "dataset": "USGS ComCat catalog",
+  "provider": "USGS",
+  "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2002-01-01T00%3A00%3A00&endtime=2002-07-02T12%3A00%3A00&minmagnitude=4.5&eventtype=earthquake&format=geojson&orderby=time-asc&limit=20000",
+  "license": "USGS-authored data are public domain in the US; contributing networks may have additional terms. See DATA_SOURCES.md.",
+  "downloaded_at": "2026-11-27T01:56:56.440284Z",
+  "processed_at": "2026-11-27T01:56:56.440292Z",
+  "query": {
+    "starttime": "2002-01-01T00:00:00",
+    "endtime": "2002-07-02T12:00:00",
+    "minmagnitude": 4.5,
+    "eventtype": "earthquake",
+    "scope": "global"
+  },
+  "checksum_sha256": "d63e7a14ad5bdf0e011f5511fd473d49835a08bfec8d34b2cbaa6d7a2468b7f6",
+  "raw_file": "data/raw/usgs-d63e7a14ad5bdf0e011f5511fd473d49835a08bfec8d34b2cbaa6d7a2468b7f6.geojson",
+  "record_count": 2250,
+  "format": "GeoJSON",
+  "processing_version": "0.1.0",
+  "limitations": [
+    "Retrospective preferred solutions; original publication times unavailable",
+    "M4 download floor truncates completeness estimation below M4",
+    "Mixed magnitude scales are not homogenized"
+  ],
+  "statistics": {
+    "received": 2250,
+    "inserted": 2094,
+    "revised": 0,
+    "unchanged": 156,
+    "rejected": 0,
+    "excluded_type": 0
+  },
+  "covered_time": [
+    "2002-01-01T05:19:48.260000",
+    "2002-07-02T10:15:59.240000"
+  ]
+}

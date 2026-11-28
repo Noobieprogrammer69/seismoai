@@ -1,0 +1,2 @@
+# Reproducible research
+Statistics: `seismoai/science.py`; supervised models: `seismoai/training.py`; neural architectures: `seismoai/deep.py`; evaluation: `seismoai/evaluation.py`; waveform experiments: `seismoai/waveform.py`. Executed experiment reports live in `artifacts/reports`; trained binaries remain ignored. The subdirectories reserve boundaries for future independently packaged research modules.

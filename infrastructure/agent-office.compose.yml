@@ -1,0 +1,37 @@
+# Optional observer for restricted coding environments. Native `make office`
+# retains upstream controls; this observer cannot launch or control sessions.
+services:
+  office:
+    image: node:26-bookworm-slim
+    network_mode: host
+    user: "1000:1000"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 384m
+    cpus: 0.5
+    pids_limit: 64
+    working_dir: /home/jover/seismicAi
+    environment:
+      AGENT_OFFICE_HOME: /office-state
+      AGENT_OFFICE_CODEX_DIR: /codex
+    volumes:
+      - ../tools/agent-office/node_modules:/home/jover/seismicAi/tools/agent-office/node_modules:ro
+      - ../.local/agent-office:/office-state
+      - /home/jover/.codex/sessions:/codex/sessions:ro
+    tmpfs: ["/tmp:size=16m,mode=1777"]
+    command: [node, tools/agent-office/node_modules/theagentoffice/dist/cli.js, --local-only, --agents, codex, --host, 127.0.0.1, --port, "4747", --no-open, --no-control]
+  verify:
+    profiles: [test]
+    image: seismicai-e2e
+    network_mode: host
+    working_dir: /app
+    environment:
+      SEISMOAI_OFFICE_URL: http://127.0.0.1:4747
+    volumes:
+      - ../scripts/verify_office.mjs:/app/verify-office.mjs:ro
+      - ../artifacts/reports:/artifacts/reports
+    mem_limit: 768m
+    cpus: 2
+    pids_limit: 128
+    command: [node, /app/verify-office.mjs]

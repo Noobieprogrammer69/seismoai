@@ -1,0 +1,35 @@
+{
+  "dataset": "USGS ComCat catalog",
+  "provider": "USGS",
+  "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_month.geojson",
+  "license": "USGS-authored data are public domain in the US; contributing networks may have additional terms. See DATA_SOURCES.md.",
+  "downloaded_at": "2026-11-27T21:55:36.182420Z",
+  "processed_at": "2026-11-27T21:55:36.182427Z",
+  "query": {
+    "coverage": "worldwide",
+    "period": "month",
+    "minmagnitude": 2.5
+  },
+  "checksum_sha256": "11bdfd75d3f50e6732d25ec8dcd5d2fc1f9748797548158bf3a9c9da0f45f940",
+  "raw_file": "data/raw/usgs-11bdfd75d3f50e6732d25ec8dcd5d2fc1f9748797548158bf3a9c9da0f45f940.geojson",
+  "record_count": 1744,
+  "format": "GeoJSON",
+  "processing_version": "0.1.0",
+  "limitations": [
+    "Retrospective preferred solutions; original publication times unavailable",
+    "M4 download floor truncates completeness estimation below M4",
+    "Mixed magnitude scales are not homogenized"
+  ],
+  "statistics": {
+    "received": 1744,
+    "inserted": 1,
+    "revised": 1,
+    "unchanged": 1742,
+    "rejected": 0,
+    "excluded_type": 2
+  },
+  "covered_time": [
+    "2026-10-28T22:06:45.772000",
+    "2026-11-27T20:55:14.936000"
+  ]
+}

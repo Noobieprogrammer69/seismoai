@@ -1,0 +1,1 @@
+{"name":"philippines","bounds":[116,4,128,22],"buffer_degrees":1,"cell_degrees":3,"download_min_magnitude":4.0,"threshold":4.5,"horizon_days":7,"step_days":7,"training_start":"2015-01-01","history_start":"1900-01-01","reporting_delay_days":1,"lookback_days":365,"seed":42,"epochs":12,"batch_size":128,"sequence_length":8,"hidden_size":16,"threads":2}

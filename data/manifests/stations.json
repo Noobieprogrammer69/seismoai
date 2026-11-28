@@ -1,0 +1,17 @@
+{
+  "dataset": "FDSN public station metadata",
+  "provider": "EarthScope",
+  "source_url": "https://service.earthscope.org/fdsnws/station/1/query?format=text&level=station&minlatitude=4&maxlatitude=22&minlongitude=116&maxlongitude=128&includerestricted=false",
+  "downloaded_at": "2026-11-26T06:07:10.960663Z",
+  "bounds": [
+    116,
+    4,
+    128,
+    22
+  ],
+  "records": 69,
+  "sha256": "1ff2e25de6e907935f96747743749a7e1f4f880bd5f774e81ec7e5fe57f2907c",
+  "format": "FDSN station text",
+  "license": "Network-specific policies; attribution retained. Waveform access not inferred.",
+  "processing_version": "0.1.0"
+}

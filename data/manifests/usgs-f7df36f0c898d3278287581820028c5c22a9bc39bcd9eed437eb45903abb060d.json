@@ -1,0 +1,38 @@
+{
+  "dataset": "USGS ComCat regional catalog",
+  "provider": "USGS",
+  "source_url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_month.geojson",
+  "license": "USGS-authored data are public domain in the US; contributing networks may have additional terms. See DATA_SOURCES.md.",
+  "downloaded_at": "2026-11-26T08:15:37.808086Z",
+  "query": {
+    "regional_filter": [
+      116,
+      4,
+      128,
+      22
+    ],
+    "buffer": 1
+  },
+  "checksum_sha256": "f7df36f0c898d3278287581820028c5c22a9bc39bcd9eed437eb45903abb060d",
+  "raw_file": "data/raw/usgs-f7df36f0c898d3278287581820028c5c22a9bc39bcd9eed437eb45903abb060d.geojson",
+  "record_count": 53,
+  "format": "GeoJSON",
+  "processing_version": "0.1.0",
+  "limitations": [
+    "Retrospective preferred solutions; original publication times unavailable",
+    "M4 download floor truncates completeness estimation below M4",
+    "Mixed magnitude scales are not homogenized"
+  ],
+  "statistics": {
+    "received": 53,
+    "inserted": 0,
+    "revised": 6,
+    "unchanged": 47,
+    "rejected": 0,
+    "excluded_type": 0
+  },
+  "covered_time": [
+    "2026-10-27T16:07:53.723000",
+    "2026-11-25T08:47:16.394000"
+  ]
+}

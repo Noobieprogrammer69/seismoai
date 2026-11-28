@@ -1,0 +1,37 @@
+{
+  "dataset": "USGS ComCat catalog",
+  "provider": "USGS",
+  "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=1975-01-01T00%3A00%3A00&endtime=1975-07-02T12%3A00%3A00&minmagnitude=4.5&eventtype=earthquake&format=geojson&orderby=time-asc&limit=20000",
+  "license": "USGS-authored data are public domain in the US; contributing networks may have additional terms. See DATA_SOURCES.md.",
+  "downloaded_at": "2026-11-27T02:02:12.997386Z",
+  "processed_at": "2026-11-27T02:02:12.997399Z",
+  "query": {
+    "starttime": "1975-01-01T00:00:00",
+    "endtime": "1975-07-02T12:00:00",
+    "minmagnitude": 4.5,
+    "eventtype": "earthquake",
+    "scope": "global"
+  },
+  "checksum_sha256": "2ae0e7f79ac92df1e67ea648632793c39a1432c9fad0769d88cd6bf975bb85c7",
+  "raw_file": "data/raw/usgs-2ae0e7f79ac92df1e67ea648632793c39a1432c9fad0769d88cd6bf975bb85c7.geojson",
+  "record_count": 1800,
+  "format": "GeoJSON",
+  "processing_version": "0.1.0",
+  "limitations": [
+    "Retrospective preferred solutions; original publication times unavailable",
+    "M4 download floor truncates completeness estimation below M4",
+    "Mixed magnitude scales are not homogenized"
+  ],
+  "statistics": {
+    "received": 1800,
+    "inserted": 1713,
+    "revised": 0,
+    "unchanged": 87,
+    "rejected": 0,
+    "excluded_type": 0
+  },
+  "covered_time": [
+    "1975-01-01T00:29:56.800000",
+    "1975-07-02T11:06:29.500000"
+  ]
+}

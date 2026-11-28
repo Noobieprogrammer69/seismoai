@@ -1,0 +1,20 @@
+{
+  "id": "API-002",
+  "title": "Keep saved-location observations within the observation cutoff",
+  "description": "Atlas source audit found seismoai/location.py queries all origin times, so future-dated source records can enter recent counts, monthly history, largest/nearest events and the nearby endpoint. Independently reproduce with isolated fixtures, then enforce a single captured UTC observation cutoff in the database query before its candidate cap. Preserve raw source rows, WGS84/dateline/polar filtering, historical diagnostics and unavailable joint-radius forecasts. Review other nearby geographic API failure bounds and record findings without broadening implementation.",
+  "agent": "core",
+  "priority": 1,
+  "status": "Ready",
+  "dependencies": [],
+  "scope": ["seismoai/location.py", "tests/test_location.py"],
+  "scientific_review_required": true,
+  "acceptance": [
+    "Future-origin rows excluded consistently from every location output before candidate limiting",
+    "Observation at the captured cutoff retained; past source records and distance semantics preserved",
+    "Meaningful isolated regression reproduces the prior behavior and verifies current behavior",
+    "Sentinel independently tests and Seismo independently reviews scientific interpretation"
+  ],
+  "documentation": ["AGENTS.md", "PROGRESS.md", "docs/agent-office/WORKFLOW.md"],
+  "tests": ["Targeted location regression", "make test", "Supported full Docker pytest", "make lint"],
+  "limitations": ["Observation-time filtering does not reconstruct historical publication availability", "No training, forecast issue or skill claim"]
+}

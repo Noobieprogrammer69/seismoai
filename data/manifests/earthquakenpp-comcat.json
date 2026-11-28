@@ -1,0 +1,24 @@
+{
+  "dataset": "EarthquakeNPP ComCat author-distributed benchmark",
+  "provider": "USGS ComCat / EarthquakeNPP authors",
+  "source_url": "https://raw.githubusercontent.com/ss15859/EarthquakeNPP/main/Datasets/ComCat/ComCat_catalog.csv",
+  "methodology_url": "https://arxiv.org/abs/2410.08226",
+  "license": "USGS public-domain earthquake catalog; benchmark repository MIT code, dataset-specific terms in Datasets/README.md",
+  "license_url": "https://github.com/ss15859/EarthquakeNPP/tree/main/Datasets",
+  "downloaded_at": "2026-11-26T10:14:35.395087+00:00",
+  "covered_time": [
+    "1971-01-01 20:36:17.720000",
+    "2020-01-16 16:56:39.140000"
+  ],
+  "bounds": [
+    -125.899,
+    31.067,
+    -112.705,
+    43.3633333
+  ],
+  "record_count": 92263,
+  "format": "CSV",
+  "checksum_sha256": "5380f71c826e0026634f4e044e18fcbc3e755dd041a031fbc72853e29a748c98",
+  "processing_version": "npp-acquisition-v1",
+  "limitations": "California benchmark, not Philippine data. Separate research storage; original publication times unavailable."
+}

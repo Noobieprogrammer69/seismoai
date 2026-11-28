@@ -1,0 +1,26 @@
+{
+  "dataset": "GEM author-harmonized global active faults (non-PB2002 constituents)",
+  "provider": "Styron & Pagani / GEM GAF-DB",
+  "source_url": "https://raw.githubusercontent.com/GEMScienceTools/gem-global-active-faults/56816508ad92fd6846dad1163b1c8c01376a2cd1/geojson/gem_active_faults_harmonized.geojson",
+  "version": "56816508ad92fd6846dad1163b1c8c01376a2cd1",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "downloaded_at": "2026-11-27T01:26:22.977188Z",
+  "raw_path": "data/raw/geology/gem-global-harmonized.json",
+  "sha256": "37babb516edfac22b5ae91744495d8546b3ae4676b4d4f68cc77da8222df20e1",
+  "processed_path": "data/processed/geology/global-faults.geojson",
+  "processed_sha256": "a8d3f237a74a62e35672879d1ad4fed82a44eafc20bcc5381c58b069bd4c81a1",
+  "display_path": "data/processed/geology/global-faults-display.geojson",
+  "display_sha256": "74337dbbf139c399996a476e29b40320938d2a3a16005e6d174968b7a1e35082",
+  "records": 9613,
+  "default_fault_query_records": 9310,
+  "retained_related_structures": {
+    "fold": 302,
+    "spreading_ridge": 1
+  },
+  "classification_note": "Source slip_type is retained. Explicit folds/ridge excluded from default fault display/proximity; accessible with include_related=true. Missing movement stays unspecified.",
+  "raw_records": 13696,
+  "publication": "2020 publication; source mapping dates vary",
+  "processing_version": "global-2",
+  "limitations": "Author harmonization may retain overlapping constituent interpretations; source catalog identifiers preserved. Bird 2003 features remain in raw and the separate plate layer. Incomplete fault inventory, nonuniform mapping scale. Simplified display is not a measurement geometry."
+}
