@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use SeismoAI in your research, please cite this software."
+title: "SeismoAI"
+type: software
+authors:
+  - family-names: "Noobieprogrammer69"
+repository-code: "https://github.com/Noobieprogrammer69/seismoai"
+url: "https://github.com/Noobieprogrammer69/seismoai"
+license: MIT
+abstract: >-
+  SeismoAI is an open-source Earth intelligence platform
+  focused on global earthquake monitoring, interactive
+  3D geographic exploration, geological analysis,
+  statistical seismology, machine learning, deep learning,
+  and experimental probabilistic earthquake forecasting.
+  The project promotes scientific transparency,
+  reproducibility, and responsible communication of
+  earthquake-related information.
+keywords:
+  - earthquake
+  - seismology
+  - earthquake forecasting
+  - machine learning
+  - deep learning
+  - artificial intelligence
+  - geospatial analysis
+  - earth science
+  - scientific computing
+  - geographic information systems
+  - probabilistic forecasting
+  - open source
